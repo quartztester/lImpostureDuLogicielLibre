@@ -1,6 +1,6 @@
 ---
 type: slide
-title: L'imposture du Logiciel Libre / Aleks / JDLL 2026
+title: The Imposture of Free Software / Aleks / JDLL 2026
 slideOptions:
     backgroundTransition: 'none'
 ---
@@ -74,52 +74,54 @@ slideOptions:
 </style>
 
 <center>
-<h1 style="margin-top: 0.5em; line-height: 1.1em; font-size: 3.5em;">L'imposture du<br/>logiciel libre</h1>
+<h1 style="margin-top: 0.5em; line-height: 1.1em; font-size: 3.5em;">The imposture<br/>of free software</h1>
 
 <br/>
 
 <div style="font-size: 1.2em;">
 <p>
-<em>a.k.a : Le logiciel libre est-il libéral ou libertaire ?</em>
+<em>a.k.a: Is free software liberal or anarchist?</em>
 
-<em>a.k.a : Le logiciel libre qui cache la forêt de l'émancipation numérique</em>
+<em>a.k.a: The free software hiding the forest of digital emancipation</em>
 
-<em>a.k.a : Logiciel libre partout, liberté nulle part</em>
+<em>a.k.a: Free software everywhere, freedom nowhere</em>
 
-<em>a.k.a : JPP des gens qui prennent le logiciel libre comme une finalité en soi,<br/>bordel de merde, on défend quoi politiquement en vrai ?</em>
+<em>a.k.a: JTFYI from people who treat free software as an end in itself,<br/>fucking hell, what exactly are we defending politically?</em>
 </p>
 </div>
 
 <br/>
 
 <h2 style="color: #333; text-align: center;">Aleks / JDLL 2026</h2>
-<h3>URL des slides : <a href="https://link.infini.fr/imposture">link.infini.fr/imposture</a></h3>
+<h3>Slides URL: <a href="https://link.infini.fr/imposture">link.infini.fr/imposture</a></h3>
 </center>
 
----
-
-## Pourquoi cette conférence
-
-- **Profonde exaspération des trucs centrés sur le logiciel libre, et de l'absence de formulation politique**
-    - Déjà dénoncé depuis au moins 8-10 ans, plutôt avec des pincettes
-    - par ex. Pyg @ RMLL 2018, *Peut-on faire du libre sans vision politique ?*
-    - et pleins d'autres
-- Titre 100% premier degré, expect spice
-- **Secouer le cocotier consensuel** : non, le libre c'est pas un truc qui va révolutionner la société
-- Nouvelle mouture d'une conf "beta" en octobre 2023 devant des non-technicien·nes @ Coopaname
-
-<br/>
-<br/>
-<br/>
-<br/>
-
-- Je pars du principe que vous êtes sensibilisé·e aux enjeux
-- ... et que vous pensez (ou pas ?) que le libre c'est fondamentalement politique
-- **Non, mon propos n'est pas de dire qu'il faut arrêter le logiciel libre, mais qu'il faut aller au-delà**
+<!-- English translation of the original French slides by Aleks (https://github.com/alexAubin/lImpostureDuLogicielLibre), shared under the same CNPL license. -->
 
 ---
 
-## À propos de moi
+## Why this talk
+
+- **Deep exasperation with everything centered on free software, and with the lack of any political framing**
+    - Already called out for at least 8-10 years, usually with kid gloves
+    - e.g. Pyg @ RMLL 2018, *Can you do free software without a political vision?*
+    - and plenty of others
+- Title is 100% sincere, expect spice
+- **Shake up the consensual coconut tree**: no, free software is not something that will revolutionize society
+- New version of a "beta" talk given in October 2023 to non-technical people @ Coopaname
+
+<br/>
+<br/>
+<br/>
+<br/>
+
+- I assume you are already aware of the stakes
+- ... and that you think (or not?) that free software is fundamentally political
+- **No, my point is not to say we should stop doing free software, but that we must go further**
+
+---
+
+## About me
 
 <center>
     <img src="https://md.globenet.org/uploads/9ecf9821-a945-4212-8a84-128cfa90f235.png" style="width: 12em;"/>
@@ -129,21 +131,21 @@ slideOptions:
     <img src="https://md.globenet.org/uploads/3cd069c9-8e0a-436c-b5f2-22b999b4e884.png" style="height: 7em;"/>
 </center>
 
-- Aleks, il/lui
-- Mec blanc cisgenre hétéro ingénieur trentenaire
-- Informaticien dans une coopérative parisienne, [Coopaname](https://coopaname.coop)
-- Contrib/mainteneur du projet [YunoHost](https://yunohost.org) (distribution Linux pour gérer facilement <small>(dans l'idéal)</small> des services numériques)
-- Membre de [Hackstub](https://hackstub.eu) (hackerspace @ Strasbourg) et [Alsace Réseau Neutre](https://arn-fai.net) / [Sans-nuage](https://)
-- J'aime les stickers, les memes et les opossums
-- Autoradicalisé par les débats à l'A.N sur la Hadopi autour de 18 ans
-- Anciennement turbo-libriste
+- Aleks, he/him
+- White cisgender straight male engineer in his thirties
+- IT worker in a Parisian worker cooperative, [Coopaname](https://coopaname.coop)
+- Contributor/maintainer of the [YunoHost](https://yunohost.org) project (a Linux distribution to easily manage <small>(in theory)</small> digital services)
+- Member of [Hackstub](https://hackstub.eu) (hackerspace @ Strasbourg) and [Alsace Réseau Neutre](https://arn-fai.net) / [Sans-nuage](https://)
+- I like stickers, memes and opossums
+- Self-radicalized around age 18 by the parliamentary debates on Hadopi
+- Formerly a turbo-free-software zealot
 
 
 
 
 ---
 
-## Les 4 libertés
+## The 4 freedoms
 
 
 <div style="display: flex; margin: auto; width: 90%;">
@@ -155,10 +157,10 @@ slideOptions:
         <img src="https://md.globenet.org/uploads/416db157-1a89-4292-97a4-d40a13244117.png"  style="width: 12em; padding-bottom: 1em;" />
     </center>
     <ol start="0" style="padding-right: 30px;">
-        <li>la liberté d'<strong>utiliser</strong> le programme, pour n'importe quel usage ;</li>
-        <li>la liberté d'<strong>étudier</strong> le fonctionnement du programme ;</li>
-        <li>la liberté de <strong>redistribuer</strong> des copies du programme ;</li>
-        <li>la liberté d'<strong>améliorer</strong> le programme et de distribuer ces améliorations.</li>
+        <li>the freedom to <strong>use</strong> the program, for any purpose;</li>
+        <li>the freedom to <strong>study</strong> how the program works;</li>
+        <li>the freedom to <strong>redistribute</strong> copies of the program;</li>
+        <li>the freedom to <strong>improve</strong> the program and distribute those improvements.</li>
     </ol>
     </div>
     <div>
@@ -169,54 +171,54 @@ slideOptions:
 <br/>
 <br/>
 
-- Émerge dans les années 80-90 : à l'époque, **si on a un ordi, on \*est\* développeur·euse**
-- **"Hack juridique"** : retourne la propriété intellectuelle contre elle-même dans l'espoir de créer un genre de "commun"
-- En pratique, formalisé dans des licences (GPL, MIT, BSD, Apache, ...) adopté par les auteurices
-- **Binaire** : si ça respecte ces 4 libertés, c'est libre, donc c'est éthique, Bien™ (sinon → c'est propriétaire, donc c'est Mal™)
+- Emerges in the 80s-90s: back then, **if you owned a computer, you \*were\* a developer**
+- **"Legal hack"**: turning intellectual property against itself in the hope of creating a sort of "commons"
+- In practice, formalized in licenses (GPL, MIT, BSD, Apache, ...) adopted by authors
+- **Binary**: if it respects those 4 freedoms, it's free, therefore it's ethical, Good™ (otherwise → it's proprietary, therefore it's Evil™)
 
 <center style="padding-top: 1em;">
-    <strong>→ Mais est-ce que les gens se tournent vers le libre vraiment pour "les 4 libertés" ?</strong>
+    <strong>→ But do people actually turn to free software for "the 4 freedoms"?</strong>
 </center>
 
 ---
 
-## Logiciel libre : pillier de l'alternumérisme
+## Free software: pillar of alt-tech (alternumérisme)
 
 <table style="width: 100%; text-align: center;">
 <tr>
-<td style="width: 50%; text-align: center; border: none;"><strong style="background-color: #ddd; padding: 0.5em;">Ce que les gens viennent chercher dans le libre</strong></td>
-<td style="width: 50%; text-align: center; border: none;"><strong style="background-color: #ddd; padding: 0.5em;">L'intention, l'ambition politique (?)</strong></td>
+<td style="width: 50%; text-align: center; border: none;"><strong style="background-color: #ddd; padding: 0.5em;">What people come to free software looking for</strong></td>
+<td style="width: 50%; text-align: center; border: none;"><strong style="background-color: #ddd; padding: 0.5em;">The intention, the political ambition (?)</strong></td>
 </tr>
 <tr>
 <td style="width: 50%; text-align: center; border: none;">
-Un alternumérisme<br/>
-Une informatique qui se fout pas de leur gueule,<br/>qui déclenche pas une mise à jour au moment d'éteindre l'ordi,<br/>prolonger la vie d'un laptop,<br/> gratuit, qui "redonne du contrôle", "éthique", "respectueuse"...
+An alternative digital world<br/>
+Computing that doesn't take the piss,<br/>that doesn't trigger an update right when you shut down the laptop,<br/>free of charge, that "gives back control", "ethical", "respectful"...
 </td>
 <td style="width: 50%; text-align: center; border: none;">
 <img src="https://md.globenet.org/uploads/a5dd12e8-86aa-47c7-8412-2cdeed17054a.jpeg" style="height: 9em;" />
 <img src="https://md.globenet.org/uploads/d8717aed-c192-4865-a17f-1aacffb73297.jpg" style="height: 9em;" />
 <img src="https://md.globenet.org/uploads/574d7dc3-8bfe-4f3b-b7bb-3a819cc04c8b.png" style="height: 7em;" />
 <br/>
-"Libriste", "Communs", JDLL, RMLL, CdL, FOSDEM, ...
+"Free software people", "Commons", JDLL, RMLL, CdL, FOSDEM, ...
 </td>
 </tr>
 <tr>
-<td style="width: 50%; text-align: center; border: none;"><strong style="background-color: #ddd; padding: 0.5em;">Ce qu'on planque sous le tapis</strong></td>
-<td style="width: 50%; text-align: center; border: none; "><strong style="background-color: #ddd; padding: 0.5em;">Ce que le logiciel libre *est vraiment*</strong></td>
+<td style="width: 50%; text-align: center; border: none;"><strong style="background-color: #ddd; padding: 0.5em;">What we sweep under the rug</strong></td>
+<td style="width: 50%; text-align: center; border: none; "><strong style="background-color: #ddd; padding: 0.5em;">What free software *actually is*</strong></td>
 </tr>
 <tr>
 <td  style="width: 50%; text-align: center;">
 <center style="padding-bottom: 0.2"><strong>
-Rien dans le logiciel libre<br/>ne garantie une quelconque "éthique" ou émancipation
+Nothing in free software<br/>guarantees any "ethics" or emancipation
 </strong></center>
 <ul>
-<li>Si "tu sais pas coder", une seule liberté te concerne : utiliser</li>
-<li><a href="https://linuxfr.org/news/les-drones-de-combat-americains-basculent-sous-linux">Drones américains sous Linux</a>, contrôle social, ... ?</li>
-<li>GAFAMs construits grâce au logiciel libre</li>
-<li>Rien n'empêche de coder des fonctionnalités toxiques</li>
-<li>Accessibilité à chier ? (cf <a href="https://cstrobbe.gitlab.io/Liberte0/">collectif Liberté 0</a>)</li>
-<li>Auto-exploitation, dictateurs-bénévoles</li>
-<li>« Si t'aimes pas, t'as qu'à contribuer ou forker »</li>
+<li>If you "can't code", exactly one freedom concerns you: use</li>
+<li><a href="https://linuxfr.org/news/les-drones-de-combat-americains-basculent-sous-linux">American combat drones running Linux</a>, social control, ... ?</li>
+<li>GAFAM built thanks to free software</li>
+<li>Nothing prevents coding toxic features</li>
+<li>Shitty accessibility? (cf <a href="https://cstrobbe.gitlab.io/Liberte0/">collectif Liberté 0</a>)</li>
+<li>Self-exploitation, dictator-volunteers</li>
+<li>"If you don't like it, just contribute or fork"</li>
 </ul>
 </td>
 <td style="width: 50%; text-align: center;"><img src="https://md.globenet.org/uploads/589a3da6-dd33-4a52-a296-b13e7742151b.png" style="height: 13em;" />
@@ -226,70 +228,70 @@ Rien dans le logiciel libre<br/>ne garantie une quelconque "éthique" ou émanci
 
 ---
 
-## Le logiciel libre : bon OK
+## Free software: fine, OK
 
-Très simple à mettre en place, "low-friction"
+Very easy to set up, "low-friction"
 
-Transparence du code
-  - → tout le monde peut auditer le code → sécurité
-  - → si y'a un truc malveillant, ça va finir par se voir
+Code transparency
+  - → anyone can audit the code → security
+  - → if there's something malicious, it will eventually be spotted
 
-~Gratuité
+~Free of charge
 
-On peut <small>(si on a les moyens)</small> forker pour s'affranchir d'un éditeur qui part en vrille ou met la clef sous la porte
-  - → ~indépendance
-  - → ~pérennité
+You can <small>(if you have the means)</small> fork to get rid of a vendor that goes off the rails or goes out of business
+  - → ~independence
+  - → ~longevity
 
 ---
 
-## L'open source : « libre » c'était déjà trop de politique ?
+## Open source: was "free" already too political?
 
 <center style="padding-top: 1em;">
     <img src="https://md.globenet.org/uploads/3ee70359-aea0-497a-b114-44d6c27fff23.jpeg" style="height: 9em;" />
     <img src="https://md.globenet.org/uploads/ce241c85-4275-4ab0-9142-c52d1e8723f4.png" style="height: 9em; padding-left: 1em;" />
 </center>
 
-Réapropriation aseptisée par les acteurs économiques
-- aussi parce que "free" software laissait trop penser que c'est gratuit = ça incite pas trop les clients à payer
-- mais confusion source "disponibles" vs sources "ouvertes à la contribution"
-- open-washing : c'est à la mode, ça sonne comme éthique mais sans trop se mouiller
+Sterilized reappropriation by economic actors
+- also because "free software" made people think too much of gratis = doesn't exactly encourage customers to pay
+- but the root confusion between sources "available" vs sources "open to contribution"
+- open-washing: it's trendy, it sounds ethical without sticking your neck out
 
 <br/>
 <br/>
 
 <center>
 
-Juridiquement : **pas de différence entre libre et open source**
+Legally: **no difference between free software and open source**
 
-Philosophiquement : **Libre = Open source + ✨ Des Valeurs ✨** <span style="color: red; font-weight: bold;">(= ??? mais lesquelles ???)</span>
+Philosophically: Free = Open source + ✨ Values ✨ <span style="color: red; font-weight: bold;">(= ??? but which ones ???)</span>
 
-Un projet sous licence AGPL qui fait la promotion d'idées catho-réactionnaire, c'est libre ou pas ?
+An AGPL-licensed project that promotes reactionary Catholic ideas — is it free or not?
 </center>
 
 ---
 
-## Le modèle économique impossible ?
+## The impossible business model?
 
 <center>
  <img src="https://md.globenet.org/uploads/40b2dca0-e7ed-40cc-abd5-8f60deaa1993.png" style="height: 9em;" />
 </center>
 
-- **Fonctionnalités payantes** (« open core ») : trucs pas libres → sourcils froncés des libristes
+- **Paid features** ("open core"): non-free stuff → furrowed brows from the free software crowd
 
-- **Vente de service** : "les gros payent" pour du support ou du dev, mais applicable seulement pour certains projets
+- **Selling services**: "the big ones pay" for support or development, but only applicable to some projects
 
-- **Mécénat** : perte d'indépendance
+- **Patronage/sponsorship**: loss of independence
 
-- **Dons / subventions** : demande pas mal d'énergie, logique "projet" alors que le plus gros du taf, c'est la maintenance
+- **Donations / grants**: takes a lot of energy, "project" logic when most of the work is maintenance
 
-- **Auto-exploitation** (a.k.a bénévolat) : applicable aux petits projets, bombe à retardement
-   - [des tonnes de logiciels sont maintenus par une poignée de personne, voir une seule personne, ... voir *zéro*](https://framatube.org/w/8uNwWJqPe4yKqnYKibD6JB?start=10m55s)
-   - [**`xz-utils`**, catastrophe évitée de justesse](https://www.youtube.com/watch?v=aoag03mSuXQ) -> un dev tout seul, sous l'eau et harcelé par les issues
-   - [**`python-requests`**, ou le logiciel libre comme piège-tremplin pour personne bipolaire](https://kennethreitz.org/essays/2026-03-18-open_source_gave_me_everything_until_i_had_nothing_left_to_give)
+- **Self-exploitation** (a.k.a volunteering): applicable to small projects, ticking time bomb
+   - [tons of software is maintained by a handful of people, sometimes a single person, sometimes *zero*](https://framatube.org/w/8uNwWJqPe4yKqnYKibD6JB?start=10m55s)
+   - [**`xz-utils`**, disaster barely averted](https://www.youtube.com/watch?v=aoag03mSuXQ) -> one lone dev, drowning and harassed by issues
+   - [**`python-requests`**, or free software as a trap-springboard for a bipolar person](https://kennethreitz.org/essays/2026-03-18-open_source_gave_me_everything_until_i_had_nothing_left_to_give)
 
 ---
 
-## Logiciel libre partout, GAFAM partout
+## Free software everywhere, GAFAM everywhere
 
 <div style="display: flex;">
 <div style="width: 75%; margin: auto;">
@@ -297,48 +299,48 @@ Un projet sous licence AGPL qui fait la promotion d'idées catho-réactionnaire,
 </div>
 <div>
     <br/><br/>
-    <div><strong>Différentes typologies</strong></div>
+    <div><strong>Different typologies</strong></div>
         <ul>
-    <li>logiciels "grand publics" / connus</li>
-    <li>logiciels niches</li>
-    <li>système d'exploitation (distros linux)</li>
-    <li>briques (librairies)</li>
-    <li>langages de programmation</li>
-    <li>formats, protocoles</li>
+    <li>"mainstream" / well-known software</li>
+    <li>niche software</li>
+    <li>operating systems (linux distros)</li>
+    <li>building blocks (libraries)</li>
+    <li>programming languages</li>
+    <li>formats, protocols</li>
 </ul>
 <br/>
 <br/>
-<strong>Les GAFAMs utilisent aussi des logiciels libres</strong>
+<strong>The GAFAM also use free software</strong>
 
-On pourrait presque dire que leur empire <br/>s'est construit *grâce* au logiciels libres ...
+You could almost say their empire <br/>was built *thanks to* free software ...
 </div>
 </div>
 
 ---
 
-## 2007 : le tournant
+## 2007: the turning point
 
-- Premiers smartphones, Android développé par Google (libre/open source, basé sur Linux !)
-- Montée de Facebook, des plateformes en ligne, du "cloud", <strong style="text-decoration-line: underline; text-decoration-thickness: 5px;">grâce au libre/open source</strong>
+- First smartphones, Android developed by Google (free/open source, based on Linux!)
+- Rise of Facebook, online platforms, the "cloud", <strong style="text-decoration-line: underline; text-decoration-thickness: 5px;">thanks to free/open source</strong>
 
 <br/>
 <br/>
 
 <center>
-→ <strong>émergence du capitalisme de surveillance, hégémonie des GAFAMs, ...</strong>
+→ <strong>emergence of surveillance capitalism, GAFAM hegemony, ...</strong>
 <br/><br/>
 <img src="https://md.globenet.org/uploads/78562462-889a-4ca6-a233-7dd4fdb1ebb4.jpeg" style="height: 12em;" />
 <img src="https://md.globenet.org/uploads/60f8601f-9684-449b-9d03-fea8eef727c7.jpeg" style="height: 12em;" />
 <img src="https://md.globenet.org/uploads/916a090d-5c1b-4e19-ab4e-f992129227f2.png" style="height: 12em;" />
 <br/><br/>
-→ Changement des "règles du jeu" : <strong>de moins en moins de programmes tournent "sur nos machines"</strong>
+→ The "rules of the game" change: <strong>fewer and fewer programs run "on our machines"</strong>
 <br/>
-→ <strong>Peu importe si ils sont libres ou non ? À quel point peut-on faire confiance aux tiers ... <br/>Qui gère les services ? Qu'advient-il des données, etc ...</strong>
+→ <strong>Does it even matter whether they are free or not? How much can we trust third parties ... <br/>Who runs the services? What happens to the data, etc ...</strong>
 </center>
 
 ---
 
-## 2014 : même Microsoft fini par faire copain
+## 2014: even Microsoft ends up playing nice
 
 <center>
 <img src="https://md.globenet.org/uploads/8cec61aa-0462-4695-86ac-9f9171c5ce0f.png" style="height: 20em;" />
@@ -347,50 +349,50 @@ On pourrait presque dire que leur empire <br/>s'est construit *grâce* au logici
 
 <br/>
 
-→ <strong style="padding-top: 1em; text-decoration-line: underline; text-decoration-thickness: 5px;">Le logiciel libre n'est plus une menace, c'est une ressource pour le capital, c'est le <em>status quo</em></strong>
+→ <strong style="padding-top: 1em; text-decoration-line: underline; text-decoration-thickness: 5px;">Free software is no longer a threat, it is a resource for capital, it is the <em>status quo</em></strong>
 </center>
 
 
 
 ---
 
-## 202x : le libre continue d'être phagocyté par les GAFAMs
+## 202x: free software keeps being engulfed by the GAFAM
 
-- **Google, sponsor numéro 1 du FOSDEM** (plus grosse conférence sur le Libre/Open Source en Europe)
+- **Google, sponsor number 1 of FOSDEM** (the biggest Free/Open Source conference in Europe)
 
 <center>
     <img src="https://md.globenet.org/uploads/b67f2da5-dd81-4e0d-859a-7d3c7e792d06.png" style="height: 25em;"  />
 
-<strong>Logiciel libre partout, libertés numériques nulle part ?</strong>
+<strong>Free software everywhere, digital freedoms nowhere?</strong>
 </center>
 
 ---
 
-## 202x : le libre continue d'être phagocyté par les GAFAMs
+## 202x: free software keeps being engulfed by the GAFAM
 
-- **[Chromium](https://fr.wikipedia.org/wiki/Chromium)/Chrome et [Android](https://fr.wikipedia.org/wiki/Android) sont des logiciels libres, pierres angulaires de l'empire Google**
+- **[Chromium](https://en.wikipedia.org/wiki/Chromium)/Chrome and [Android](https://en.wikipedia.org/wiki/Android) are free software, cornerstones of the Google empire**
 
 <center>
     <img src="https://md.globenet.org/uploads/282e5e32-adf1-4af2-ad7b-2056ef8a9e81.png" style="height: 6em;" />
 </center>
 
 
-- **Firefox est financé [à 90% par Google](https://fr.wikipedia.org/wiki/Mozilla_Firefox#Partenariats_et_d%C3%A9pendance_%C3%A0_Google)**
+- **Firefox is funded [90% by Google](https://en.wikipedia.org/wiki/Firefox#Google)**
     - ?!?!?
-    - Un logiciel « libre » ? Les devs de Mozilla sont-iels « libres » de coder n'importe quel fonctionnalité ?
-    - Pourtant un enjeu énorme en terme d'évolution des règles/fonctionnement du web
+    - A "free" piece of software? Are Mozilla devs "free" to code any feature they want?
+    - Yet a huge stake in terms of the evolution of the rules/how the web works
 
-- **Amazon qui abuse de MongoDB sans contribuer en retour** ([1](https://techcrunch.com/2019/01/09/aws-gives-open-source-the-middle-finger/), [2](https://mjtsai.com/blog/2019/01/14/aws-mongodb-and-the-economic-realities-of-open-source/))
-    - Planche à billet pour Amazon sous forme de SaaS
-    - MongoDB et Elasticsearch contre-attaquent en créant [la license SSPL](https://en.wikipedia.org/wiki/Server_Side_Public_License) (Server-Side Public License, un genre de AGPL hardcore)
-    - ... pas considérée comme libre
-    - → échec et mat, **soit le grand capital exploite "les communs", soit restreindre l'usage (liberté 0) = ÇéPaLibre™**
+- **Amazon abusing MongoDB without giving anything back** ([1](https://techcrunch.com/2019-01-09/aws-gives-open-source-the-middle-finger/), [2](https://mjtsai.com/blog/2019-01-14/aws-mongodb-and-the-economic-realities-of-open-source/))
+    - Money printer for Amazon in the form of SaaS
+    - MongoDB and Elasticsearch strike back by creating [the SSPL license](https://en.wikipedia.org/wiki/Server_Side_Public_License) (Server-Side Public License, a kind of hardcore AGPL)
+    - ... not considered free
+    - → checkmate, **either big capital exploits "the commons", or you restrict usage (freedom 0) = That'sNotFree™**
 
-- **Microsoft entraîne son IA sur les bases de code hébergées sur GitHub** ...
+- **Microsoft trains its AI on code repositories hosted on GitHub** ...
 
 ---
 
-## L'enlisement dogmatique : l'épisode de la charte CHATONS
+## Dogmatic bogging-down: the CHATONS charter episode
 
 
 <center>
@@ -400,44 +402,44 @@ On pourrait presque dire que leur empire <br/>s'est construit *grâce* au logici
 </center>
 
 <center style="padding-top: 0.5em;"><strong>
-    Zone grise : recréer de l'interopérabilité peut nécessiter <span style="text-decoration-line: underline; text-decoration-thickness: 5px;"> des briques propriétaires</span> !! ... ??
+    Grey area: recreating interoperability may require <span style="text-decoration-line: underline; text-decoration-thickness: 5px;"> proprietary building blocks</span> !! ... ??
 </strong></center>
 
-**Schisme**
-- **Librisme puriste dogmatique** : <strong>\*100%\*</strong> de libre et puis c'est tout, quitte à exclure des usages, des cas légitimes, des collectifs ...
-- **Informatique émancipatrice** : logiciel libre ni suffisant, (ni nécessaire?), à équilibrer avec le pragmastisme et la finalité, approche plus générale ...
+**Schism**
+- **Dogmatic purist free-software-ism**: <strong>\*100%\*</strong> free and that's it, even at the cost of excluding use cases, legitimate situations, collectives ...
+- **Emancipatory computing**: free software is not sufficient, (nor necessary?), to be balanced with pragmatism and purpose, a broader approach ...
 
 <center style="padding-top: 0.5em;"><strong>
-→ 3~6 mois d'énergie bénévole engloutie, le collectif CHATONS qualifié de "propriétaire", ça a pris des proportions dingues ...
+→ 3~6 months of volunteer energy swallowed up, the CHATONS collective labeled "proprietary", it took insane proportions ...
 </strong></center>
 
 ---
 
-## Le logiciel libre : une lutte obsolète
+## Free software: an obsolete struggle
 
-- Le logiciel libre a été inventé **il y a 40 ans**
-- Pas vraiment de remise en cause ou d'évolution depuis, malgré le zbeul des 20 dernières années
+- Free software was invented **40 years ago**
+- Not really questioned or evolved since, despite the mayhem of the last 20 years
 
 <br/>
 <br/>
 <center style="font-size: 1.2em;">
-    <strong>En réalité, <span style="text-decoration-line: underline; text-decoration-thickness: 5px;">si demain le code de Facebook ou Twitter était publié sous licence libre</span></strong><br/>
-    <strong><span style="text-decoration-line: underline; text-decoration-thickness: 5px;">grosso-modo ça ne change rien aux enjeux de société</span></strong>
+    <strong>In reality, <span style="text-decoration-line: underline; text-decoration-thickness: 5px;">if tomorrow Facebook's or Twitter's code were published under a free license</span></strong><br/>
+    <strong><span style="text-decoration-line: underline; text-decoration-thickness: 5px;">it would change basically nothing about the societal stakes</span></strong>
 </center>
 <br/>
 
-- **Gouvernance** : c'est Facebook / Twitter qui choisi comment évolue son code / les "règles du jeu".
-    - Fais une PR si tu veux, elle sera pas intégrée
-- **Effet réseau** : tu peux forker / monter ton propre Facebook si tu veux, y'aura personne dessus
-- **Centralisation, monétisation de la vie privée, surveillance généralisée** : si c'est centralisé et que ça grossit, ça finira par être corrompu par l'argent et le pouvoir
-- **Impunité** : code ouvert ou pas, on sait que les GAFAMs ne sont pas en danger malgré tous les scandales déguelasses
+- **Governance**: it is Facebook / Twitter who decides how its code / the "rules of the game" evolve.
+    - Send a PR if you want, it won't be merged
+- **Network effect**: you can fork / start your own Facebook if you want, nobody will be on it
+- **Centralization, monetization of private life, generalized surveillance**: if it's centralized and keeps growing, it will end up corrupted by money and power
+- **Impunity**: open code or not, we know the GAFAM are not in danger despite all the disgusting scandals
 - ...
 
 <br/>
 <br/>
 <center style="font-size: 1.2em;">
-   <strong style="text-decoration-line: underline; text-decoration-thickness: 5px;">Chrome(ium) et Android sont libres, ça n'enlève pas de pouvoir à Google, au contraire</strong><br/>
-    <strong>Certains outils / briques libres viennent de Meta ou Twitter : Bootstrap, React, Docusaurus, ...</strong>
+   <strong style="text-decoration-line: underline; text-decoration-thickness: 5px;">Chrome(ium) and Android are free, that doesn't take any power away from Google, quite the opposite</strong><br/>
+    <strong>Some free tools / building blocks come from Meta or Twitter: Bootstrap, React, Docusaurus, ...</strong>
 <br/>
 </center>
 
@@ -446,41 +448,41 @@ On pourrait presque dire que leur empire <br/>s'est construit *grâce* au logici
 
 <br/>
 <center>
-    <h2>« Free Software, Free Society », vraiment mec ?</h2>
+    <h2>"Free Software, Free Society", really dude?</h2>
 </center>
 
 
 <div style="width: 80%; margin: auto; border-left: 10px solid lightgrey; padding-left: 10px; ">
     <em>
-Radier des chômeurs avec des e-mails envoyés sur Thunderbird, refuser un traitement avec un classeur LibreOffice Calc, ça n’améliore rien.
+Deleting unemployed people's benefits with emails sent on Thunderbird, refusing someone's medical treatment with a LibreOffice Calc spreadsheet, changes nothing for the better.
 
-Que notre police raciste tue sans forme de procès puis saisisse son rapport sous Linux ne la rendra pas moins raciste.
+That our racist police kills without due process and then files its report under Linux won't make it less racist.
 
-La vidéosurveillance ne me rendra pas la vie plus douce si je sais que tout est sauvegardé sur un serveur auto-hébergé et regardé sur VLC installé sur Manjaro.
+Video surveillance won't make my life sweeter if I know everything is stored on a self-hosted server and watched on VLC installed on Manjaro.
 
-Dans une société raciste, capitaliste, sexiste et réactionnaire sur tous les domaines, tout reste pourri et amer, même s’il y a Tux sur le fond d’écran. Elon Musk vous paraîtrait-il plus sympathique s’il était un fervent admirateur des licences GPL ? Quid de <a href="https://www.portail-ie.fr/univers/blockchain-data-et-ia/2024/grok-1-lia-open-source-delon-musk-alimentee-par-x/">son IA Open Source</a>?
+In a society that is racist, capitalist, sexist and reactionary on every front, everything stays rotten and bitter, even if there's a Tux on the wallpaper. Would Elon Musk seem friendlier if he were a fervent admirer of GPL licenses? What about <a href="https://www.portail-ie.fr/univers/blockchain-data-et-ia/2024/grok-1-lia-open-source-delon-musk-alimentee-par-x/">his Open Source AI</a>?
     </em>
 </div>
 
 <center>
-(copypasta de <a href="https://blog.cyphergoat.net/blog/a-quoi-servent-les-libristes/">À quoi servent les libristes -- Cyphergoat.net</a>)
+(copy-pasta from <a href="https://blog.cyphergoat.net/blog/a-quoi-servent-les-libristes/">À quoi servent les libristes -- Cyphergoat.net</a>, itself translated from French)
 </center>
 
 <br/>
 
 <center>
-<em>« Oui non mais c'est parce que le logiciel libre est <strong>neutre,</strong><br/>
-    on peut pas restreindre l'usage, c'est une pente glissante ! »</em>
+<em>"Yeah no but that's because free software is <strong>neutral,</strong><br/>
+    you can't restrict usage, it's a slippery slope!"</em>
 
-→ Ok mec, perso j'ai pas envie de rester neutre face au bruit des bottes.
-**Dans un an on peut avoir l'ED au pouvoir et toi tu ... installes Coreboot et organise des TupperVim ?**
+→ OK dude, personally I don't feel like staying neutral while the jackboots march.
+**In a year the far-right could be in power and you ... install Coreboot and organize TupperVim meetups?**
 </center>
 
 
 ---
 
 <center>
-    <h2>L'imposture du logiciel libre</h2>
+    <h2>The imposture of free software</h2>
 </center>
 
 <center>
@@ -492,15 +494,15 @@ Dans une société raciste, capitaliste, sexiste et réactionnaire sur tous les 
 <img src="https://md.globenet.org/uploads/f1146fb2-bff0-46b2-b20b-c759906f1429.jpg" style="height: 10em;" />
 <br/>
 
-<strong>More like « Free Software, Free Les Ingés de la Silicon Valley », amirite?</strong>
+<strong>More like "Free Software, Free Silicon Valley Engineers", am I right?</strong>
 
 </center>
 
 ---
 
 <center>
-    <h2>Le logiciel libre est une lutte obsolète,</br>
-    et pourtant cache la forêt de l'émancipation numérique</h2>
+    <h2>Free software is an obsolete struggle,</br>
+    and yet it hides the forest of digital emancipation</h2>
 
 
  <img src="https://md.globenet.org/uploads/6ea6e724-84bd-4dd7-8ea4-614feba6c345.png" style="height: 25em;" />
@@ -509,35 +511,35 @@ Dans une société raciste, capitaliste, sexiste et réactionnaire sur tous les 
 ---
 
 <center>
-    <h1 style="font-size: 3em; width: 75%; margin-top: 2.5em;">Qu'est-ce qu'on<br/>défend<br/><span style="text-decoration-line: underline; text-decoration-thickness: 10px;">vraiment</span> ?</h1>
+    <h1 style="font-size: 3em; width: 75%; margin-top: 2.5em;">What are we<br/>really<br/><span style="text-decoration-line: underline; text-decoration-thickness: 10px;">defending</span>?</h1>
 </center>
 
 ---
 
-## Qu'est-ce qu'on défend vraiment ?
+## What are we really defending?
 
 <br/>
 <center>
-<strong>Si le logiciel libre est juste une facette d'une lutte plus large,
+<strong>If free software is just one facet of a broader struggle,
     <br/>
-    comment la définir ?</strong>
+    how do we define it?</strong>
 </center>
 <br/><br/>
 
 <div style="display: flex;" >
     <div style="width: 50%; padding: 0 70px;">
         <ul>
-            <li>Décentralisation d'internet</li>
-            <li>Chiffrement bout en bout</li>
-            <li>Respect de la vie privée</li>
-            <li>Gouvernances horizontales</li>
-            <li>FAI associatifs</li>
-            <li>Dénoncer la technopolice, PRISM/5EYES ...</li>
-            <li>Interopérabilité</li>
-            <li>Transparence de la technique</li>
-            <li>Accessibilité, inclusivité</li>
-            <li>Sobriété technologique, anti-obsolecence</li>
-            <li>Consentement</li>
+            <li>Decentralization of the internet</li>
+            <li>End-to-end encryption</li>
+            <li>Respect for privacy</li>
+            <li>Horizontal governance</li>
+            <li>Non-profit ISPs</li>
+            <li>Calling out the techno-police, PRISM/5EYES ...</li>
+            <li>Interoperability</li>
+            <li>Transparency of technology</li>
+            <li>Accessibility, inclusivity</li>
+            <li>Technological sobriety, anti-obsolescence</li>
+            <li>Consent</li>
             <li>...</li>
         </ul>
     </div>
@@ -545,36 +547,36 @@ Dans une société raciste, capitaliste, sexiste et réactionnaire sur tous les 
         <br/>
         <br/>
         <br/>
-        <strong>→ Quel dénominateur commun ?</strong>
+        <strong>→ What is the common denominator?</strong>
     </div>
 </div>
 
 ---
 
-## Qu'est-ce qu'on défend vraiment ?
+## What are we really defending?
 
 <br/>
 <center>
-<strong>Si le logiciel libre est juste une facette d'une lutte plus large,
+<strong>If free software is just one facet of a broader struggle,
     <br/>
-    comment la définir ?</strong>
+    how do we define it?</strong>
 </center>
 <br/><br/>
 
 <div style="display: flex;" >
     <div style="width: 50%; padding: 0 70px;">
         <ul>
-            <li>Décentralisation d'internet</li>
-            <li>Chiffrement bout en bout</li>
-            <li>Respect de la vie privée</li>
-            <li>Gouvernances horizontales</li>
-            <li>FAI associatifs</li>
-            <li>Dénoncer la technopolice, PRISM/5EYES ...</li>
-            <li>Interopérabilité</li>
-            <li>Transparence de la technique</li>
-            <li>Accessibilité, inclusivité</li>
-            <li>Sobriété technologique, anti-obsolecence</li>
-            <li>Consentement</li>
+            <li>Decentralization of the internet</li>
+            <li>End-to-end encryption</li>
+            <li>Respect for privacy</li>
+            <li>Horizontal governance</li>
+            <li>Non-profit ISPs</li>
+            <li>Calling out the techno-police, PRISM/5EYES ...</li>
+            <li>Interoperability</li>
+            <li>Transparency of technology</li>
+            <li>Accessibility, inclusivity</li>
+            <li>Technological sobriety, anti-obsolescence</li>
+            <li>Consent</li>
             <li>...</li>
         </ul>
     </div>
@@ -582,41 +584,41 @@ Dans une société raciste, capitaliste, sexiste et réactionnaire sur tous les 
         <br/>
         <br/>
         <br/>
-        <strong>→ Quel dénominateur commun ?
+        <strong>→ What is the common denominator?
         <br/><br/>
-        Lutter contre les rapports de domination
+        Fighting the power relations
         <br/>
-        véhiculés par la technologie / les outils
+        carried by technology / tools
         <br/>
         <br/>
-        L'émancipation,<br/>l'horizontalité, l'auto-détermination</strong>
+        Emancipation,<br/>horizontality, self-determination</strong>
     </div>
 </div>
 
 <br/>
 <center>
-    <strong>Dis-donc ça ressemble furieusement à la définition de "libertaire" ou "anarchisme"</strong>
+    <strong>Well well, that suspiciously resembles the definition of "libertarian (anarchist)" or "anarchism"</strong>
 </center>
 
 
 ---
 
-## Le cyber-anarchisme
+## Cyber-anarchism
 
-(Non l'anarchisme c'est pas le chaos ni poser des bombes dans le métro, merci CNews et BFMTV...)
+(No, anarchism is not chaos, and it's not planting bombs in the metro, thanks CNews and BFMTV...)
 
-Wikipédia :
+Wikipedia:
 <div style="padding-left: 15px; border-left: 15px solid grey; width: 85%; margin: auto;">
-    Le projet <strong>libertaire</strong> ou <strong>anarchiste</strong> a pour but de développer <strong>une société sans domination et sans exploitation, où les individus-producteurs s'associent et coopèrent librement dans une dynamique d'autogestion, de fédéralisme et de liberté politique</strong> par la démocratie directe organisée autour du mandatement impératif.
+    The <strong>libertarian</strong> or <strong>anarchist</strong> project aims to build <strong>a society without domination or exploitation, where producer-individuals freely associate and cooperate through dynamics of self-management, federalism and political liberty</strong> via direct democracy organized around imperative mandates.
 </div>
 
-Appliqué à l'informatique, au numérique, aux technologies, ça donne :
+Applied to computing, to the digital, to technology, this gives:
 <center>
 
-(Le télé-communisme ? le techno-libertarisme ?)
+(Tele-communism? techno-libertarianism?)
 
 <h4>
-    le cyber-anarchisme, voire même ✨ le cyber-LGBTQIACABnarchisme ✨
+    cyber-anarchism, or even ✨ cyber-LGBTQIACABnarchism ✨
 </h4>
 
 
@@ -625,8 +627,8 @@ Appliqué à l'informatique, au numérique, aux technologies, ça donne :
 <img src="https://md.globenet.org/uploads/b1fd12ad-0801-4523-b51e-f6a7a6461d5c.jpg" style="height: 8em;" />
 
 <h5>
-La critique des rapports de pouvoir véhiculés par la technologie / les outils,<br/>
-la réappropriation, l'émancipation, la construction d'outils au travers de dynamiques horizontales...
+Critiquing the power relations carried by technology / tools,<br/>
+reappropriation, emancipation, building tools through horizontal dynamics...
 </h5>
 
 
@@ -639,67 +641,67 @@ la réappropriation, l'émancipation, la construction d'outils au travers de dyn
 <br/>
 <center style="font-size: 1.2em;">
     <h2>
-        Étape 1
+        Step 1
     </h2>
-<strong>Renommer les JDLL en</strong>
+<strong>Rename JDLL (Libre Software Days) to</strong>
 <br/>
 
-✨ Journées de l'Émancipation Technologique et De l'Anarcho-Informatique-Libertaire ✨
+✨ Days of Technological Emancipation and Anarcho-Libertarian Computing ✨
 
-<h3>(JÉTD'AIL)</h3>
+<h3>(DTEALC)</h3>
 
 
-ou bien
+or alternatively
 
-✨ Congrès de l'Informatique Anarchiste ✨
+✨ Congress of Internet Anarchists ✨
 
 <h3>(CIA)</h3>
 
 
-ou bien
+or alternatively
 
-✨ Congrès du Numérique et de l'Informatique Libertaire ✨
+✨ Congress of Non-Interfering Liberties ✨
 
-<h3>(CNIL)</h3>
+<h3>(CNIL — as in the French data protection authority)</h3>
 
 </center>
 
 ---
 
-## Converger avec les autres luttes
+## Converging with other struggles
 
-## Y'a milles trucs à apprendre avec les autres camarades
+## There are a thousand things to learn from other comrades
 
-- Comment créer des espaces inclusifs (IRL ou online)
-- Techniques d'éduc pop
-- Méthodes d'accueil, d'animation, d'organisation de communauté, intelligence collective
-- Savoir prendre soin des collectifs
-- Savoir communiquer avec le public
-- Enjeux écologiques
-- Théories politiques
-- Comprendre de quoi les gens ont vraiment besoin en terme d'outils ou fonctionnalité, sur le terrain
-- Comprendre en quoi les outils qui existent n'y répondent pas
+- How to create inclusive spaces (IRL or online)
+- Popular education techniques
+- Methods for welcoming, facilitating, organizing communities, collective intelligence
+- Knowing how to care for collectives
+- Knowing how to communicate with the public
+- Ecological stakes
+- Political theories
+- Understanding what people actually need in terms of tools or features, on the ground
+- Understanding why existing tools don't meet those needs
 - ...
 
 <center>
-Voir aussi : <a href="http://www.cooperations.infini.fr/spip.php?article11428">Dépasser le fonctionnement en silo : la "tragédie du LSD", Libre, Solidaire et Durable</a>
+See also: <a href="http://www.cooperations.infini.fr/spip.php?article11428">Beyond working in silos: the "tragedy of LSD" — Free, Solidary, Sustainable (Libre, Solidaire, Durable)</a>
 <br/>
 <img src="https://md.globenet.org/uploads/58fbfd3b-1513-45f3-95ec-33a92d6205f0.jpeg" style="height: 9em;" />
 </center>
 
 ---
 
-## Fuck le mépris techno-solutioniste
+## Fuck techno-solutionist contempt
 
-L'émancipation numérique est **une question systémique**, bien au dela des aspects purement "logiciels" ou "techniques" ...
+Digital emancipation is **a systemic question**, far beyond purely "software" or "technical" aspects ...
 
-- *« Les gens sont cons d'utiliser Whatapp alors que y'a Signal »*
-  - Oui bah en fait, quitter Whatsapp ça peut vouloir dire se couper de sa famille. Se couper de sa famille, ça rend libre ?
+- *"People are stupid for using WhatsApp when Signal exists"*
+  - Well actually, leaving WhatsApp can mean cutting yourself off from your family. Does cutting yourself off from your family make you free?
 
 <br/>
 
-- *« LoL t'utilises Google/Windaube/un Mac, c'est pas bien »*
-  - Oui bah, en fait, si c'était facile de quitter une hégémonie, le problème n'existerais pas
+- *"LOL you use Google/Windows/a Mac, that's bad"*
+  - Well actually, if leaving a hegemony were easy, the problem wouldn't exist
 
 <center style="padding: 30px 0;">
 <img src="https://md.globenet.org/uploads/403497b8-caa4-48a9-9051-e1c13d1c6f56.jpg" style="height: 12em;"/>
@@ -707,88 +709,88 @@ L'émancipation numérique est **une question systémique**, bien au dela des as
 
 <center>
 <strong>
-On émancipera personne à grand coup d'injonctions techno-solutionistes culpabilisantes.
+We won't emancipate anyone with heavy-handed, guilt-tripping techno-solutionist injunctions.
 
-C'est juste une manière de faire l'autruche sur tout un pan du problème, et se placer au dessus des autres.
+It's just a way of burying your head in the sand about a whole part of the problem, while placing yourself above others.
 </strong>
 </center>
 
 ---
 
-## Lutter, c'est collectif
+## Struggling is collective
 
 <center>
 <img src="https://md.globenet.org/uploads/3c82c63c-fa6a-4539-badb-bf757d19054c.png" style="height: 2em;" />
 </center>
 
-- « Moi j'auto-héberge mes mails »
-    - Génial, mais si tout le reste de la société utilise GMail, Google aura quand même tes e-mails
+- "I self-host my email"
+    - Great, but if the rest of society uses GMail, Google will still have your emails
 
-- « T'as qu'à faire pareil, il suffit d'utiliser Docker, c'est facile »
-    - En fait, non, c'est pas facile, t'es juste un mec blanc ingénieur auto-didacte qui baigne dans l'informatique
+- "Just do the same, you only have to use Docker, it's easy"
+    - Actually, no, it's not easy, you're just a white self-taught engineer guy who bathes in computing
 
-- « Le gouvernement censure mais moi je sais utiliser un VPN et changer mes DNS »
-    - Tant mieux pour toi, quid des 99.99% restant de la population ?
+- "The government censors, but I know how to use a VPN and change my DNS"
+    - Good for you, what about the remaining 99.99% of the population?
 
 <br/><br/>
 
 <center><strong>
-Si seulement toi et tes potes ingénieurs savent s'émanciper,<br/>
-c'est pas de l'émancipation,<br/>
-c'est juste de la techno-branlette entre privilégiés
+If only you and your engineer buddies know how to emancipate yourselves,<br/>
+that's not emancipation,<br/>
+that's just techno-wanking among the privileged
 </strong></center>
 
 
 ---
 
-## Check tes privilèges
+## Check your privileges
 
-Profil typique du libriste : homme blanc hétéro cisgenre, jeune, valide, bac+5 / auto-didacte, né en Occident
+Typical profile of a free-software zealot: young, able-bodied, white cisgender straight man, master's degree / self-taught, born in the West
 
 <center>
-<strong>→ À quel point tu crois pouvoir être subversif et créer un alternumérisme émancipateur,<br/>quand toi-même tu fais parti du top 0.1% des privilégiés à l'échelle mondiale ?</strong>
+<strong>→ How subversive do you think you can be, building an emancipatory alt-tech,<br/>when you yourself are in the top 0.1% of the privileged at a global scale?</strong>
 </center>
 
 <br/>
 
-- [5-10%](https://arxiv.org/pdf/2105.08777) de femmes dans le logiciel libre (~1% dans Debian), contre [~20%](https://rootstack.com/en/blog/women-tech-2024-increasing-their-presence-development-world) dans l'informatique en général
-- LinuxFR qui s'enflamment au moindre point médian, soudaine empathie pour les personnes dyslexiques
-- 32 libristes qui sortent du bois dès que ça parle de faire un événement en non-mixité / mixité choisie
-    - ex. LUGate @ Strabourg : réaction sur la ML du LUG pour l'atelier Cybercabanes par Hackstub/Hacqueen en 2022
-- Des témoignages à la pelle de personnes qui se sentent pas légitimes, ou de l'effort que ça demande de s'intégrer dans un tel milieu
-- *« Oh non y'a un drapeau trans dans mon interface, pourtant la technologie devrait rester neuuuuuutre »*
+- [5-10%](https://arxiv.org/pdf/2105.08777) women in free software (~1% in Debian), vs [~20%](https://rootstack.com/en/blog/women-tech-2024-increasing-their-presence-development-world) in computing in general
+- LinuxFR working itself into a frenzy at the slightest inclusive midpoint dot, with sudden empathy for dyslexic people
+- 32 free-software zealots coming out of the woodwork as soon as someone mentions a non-mixed / chosen-mix event
+    - e.g. LUGate @ Strasbourg: reaction on the LUG mailing list to the Cybercabanes workshop by Hackstub/Hacqueen in 2022
+- Testimonies in bulk from people who don't feel legitimate, or about the effort it takes to fit into such an environment
+- *"Oh no there's a trans flag in my interface, yet technology should stay neuuuuuutral"*
 
 <center>
 <img src="https://md.globenet.org/uploads/845a5f4e-1527-4381-83ce-fada33d93568.png" style="height: 7em;" />
 <img src="https://md.globenet.org/uploads/0eab6ac4-5945-4ebb-b61a-554c89b2c61f.jpg" style="height: 7em;" />
 
-Apparament, "afficher un drapeau trans le 31 mars" = "pousser une idéologie politique" (au secours) 🤦
+Apparently, "displaying a trans flag on March 31st" = "pushing a political ideology" (help) 🤦
 </center>
 
 ---
 
-## Check tes privilèges
+## Check your privileges
 
-Profil typique du libriste : homme blanc hétéro cisgenre, jeune, valide, bac+5 / auto-didacte, né en occident
+Typical profile of a free-software zealot: young, able-bodied, white cisgender straight man, master's degree / self-taught, born in the West
 
 <center>
-<strong>→ À quel point tu crois pouvoir être subversif et créer un alternumérisme émancipateur,<br/>quand toi-même tu fais parti du top 0.1% des privilégiés à l'échelle mondiale ?</strong>
+<strong>→ How subversive do you think you can be, building an emancipatory alt-tech,<br/>when you yourself are in the top 0.1% of the privileged at a global scale?</strong>
 </center>
 
 <br/>
 
-- [5-10%](https://arxiv.org/pdf/2105.08777) de femmes dans le logiciel libre (~1% dans Debian), contre [~20%](https://rootstack.com/en/blog/women-tech-2024-increasing-their-presence-development-world) dans l'informatique en général
-- LinuxFR qui s'enflamment au moindre point médian, soudaine empathie pour les personnes dyslexiques
-- 32 libristes qui sortent du bois dès que ça parle de faire un événement en non-mixité / mixité choisie
-    - ex. LUGate @ Strabourg : réaction sur la ML du LUG pour l'atelier Cybercabanes par Hackstub/Hacqueen en 2022
-- Des témoignages à la pelle de personnes qui se sentent pas légitimes, ou de l'effort que ça demande de s'intégrer dans un tel milieu
-- *« Oh non y'a un drapeau trans dans mon interface, pourtant la technologie devrait rester neuuuuuutre »*
+- [5-10%](https://arxiv.org/pdf/2105.08777) women in free software (~1% in Debian), vs [~20%](https://rootstack.com/en/blog/women-tech-2024-increasing-their-presence-development-world) in computing in general
+- LinuxFR working itself into a frenzy at the slightest inclusive midpoint dot, with sudden empathy for dyslexic people
+- 32 free-software zealots coming out of the woodwork as soon as someone mentions a non-mixed / chosen-mix event
+    - e.g. LUGate @ Strasbourg: reaction on the LUG mailing list to the Cybercabanes workshop by Hackstub/Hacqueen in 2022
+- Testimonies in bulk from people who don't feel legitimate, or about the effort it takes to fit into such an environment
+- *"Oh no there's a trans flag in my interface, yet technology should stay neuuuuuutral"*
 
 <center>
 <img src="https://md.globenet.org/uploads/845a5f4e-1527-4381-83ce-fada33d93568.png" style="height: 7em;" />
 <img src="https://md.globenet.org/uploads/0eab6ac4-5945-4ebb-b61a-554c89b2c61f.jpg" style="height: 7em;" />
 
-Apparament, "afficher un drapeau trans le 31 mars" = "pousser une idéologie politique" (au secours) 🤦
+Apparently, "displaying a trans flag on March 31st" = "pushing a political ideology" (help) 🤦
 </center>
 
 
@@ -805,7 +807,7 @@ Apparament, "afficher un drapeau trans le 31 mars" = "pousser une idéologie pol
 
 ---
 
-## L'écologie, bah c'est un sujet aussi
+## Ecology, well, that's a subject too
 
 
 <center style="padding-top: 3em;">
@@ -813,19 +815,19 @@ Apparament, "afficher un drapeau trans le 31 mars" = "pousser une idéologie pol
 <span style="display: inline-block; width: 100px;"></span>
 <img src="https://md.globenet.org/uploads/90ef0c11-4c90-4d2d-b3b0-07879dd421bd.png" style="height: 17em;" />
 </center>
-<div style="padding-left: 350px;"><small>(idée de visuel <a href="https://louisderrac.com/conferences/libre-acceptable/">volée à Louis Derrac</a>)</small></div>
+<div style="padding-left: 350px;"><small>(visual idea <a href="https://louisderrac.com/conferences/libre-acceptable/">stolen from Louis Derrac</a>)</small></div>
 
 <center style="font-weight: bold; padding-top: 1em;">
-    → Tout ça a des implications concrètes en terme de matériel acheté par les gens, donc fabriqué, donc miné
+    → All of this has concrete implications in terms of hardware people buy, hence manufactured, hence mined
     <br/>
-    et en terme de "qui dans le monde peut effectivement utiliser ces logiciels"
+    and in terms of "who in the world can actually use this software"
 </center>
 
 
 ---
 
 
-## Le logiciel libre comme technocratie / do-ocratie
+## Free software as technocracy / do-ocracy
 
 
 <center>
@@ -834,7 +836,7 @@ Apparament, "afficher un drapeau trans le 31 mars" = "pousser une idéologie pol
 
 ---
 
-## Le logiciel libre comme technocratie / do-ocratie
+## Free software as technocracy / do-ocracy
 
 
 <center>
@@ -843,7 +845,7 @@ Apparament, "afficher un drapeau trans le 31 mars" = "pousser une idéologie pol
 
 ---
 
-## "T'as qu'à contribuer", "T'as qu'à faire une PR"
+## "Just contribute", "Just send a PR"
 
 <center>
     <img src="https://md.globenet.org/uploads/6088c97d-3653-42f4-81f9-ad5b6f9197bc.jpg" style="height: 25em;" />
@@ -859,49 +861,49 @@ Apparament, "afficher un drapeau trans le 31 mars" = "pousser une idéologie pol
 
 ---
 
-## Le logiciel libre comme technocratie / do-ocratie
+## Free software as technocracy / do-ocracy
 
 <center>
 
 <div width="100%" style="padding-top: 3em;">
-Les 4 libertés du logiciel libre (en tant que dev qui a du temps et de l'énergie) :
+The 4 freedoms of free software (as a developer with time and energy):
 </div>
 
 <div>
 <ol start="0" width="100%">
-    <li>utiliser</li>
-    <li>étudier</li>
-    <li>redistribuer</li>
-    <li>améliorer</li>
+    <li>use</li>
+    <li>study</li>
+    <li>redistribute</li>
+    <li>improve</li>
 </ol>
 </div>
 
 ---
 
-## Le logiciel libre comme technocratie / do-ocratie
+## Free software as technocracy / do-ocracy
 
 <center>
 
 <div width="100%" style="padding-top: 3em;">
-    Les 4 libertés du logiciel libre <strong>en tant qu'utilisateur⋅ice</strong> :
+    The 4 freedoms of free software <strong>as a user</strong>:
 </div>
 
 <div>
 <ol start="0" width="100%">
-    <li style="font-weight: bold;">utiliser</li>
-    <li style="text-decoration: line-through;">étudier</li>
-    <li style="text-decoration: line-through;">redistribuer</li>
-    <li style="text-decoration: line-through;">améliorer</li>
+    <li style="font-weight: bold;">use</li>
+    <li style="text-decoration: line-through;">study</li>
+    <li style="text-decoration: line-through;">redistribute</li>
+    <li style="text-decoration: line-through;">improve</li>
 </ol>
 </div>
 
 <div style="padding-top: 3em;">
-(Funfact : les premières définitions du logiciel libre n'incluaient même pas la liberté 0 ...)
+(Fun fact: the earliest definitions of free software didn't even include freedom 0 ...)
 
 <br/>
 
 <strong >
-En terme de base pour l'émancipation, on a vu mieux...
+As a foundation for emancipation, we've seen better...
 </strong>
 </div>
 
@@ -909,75 +911,75 @@ En terme de base pour l'émancipation, on a vu mieux...
 
 ---
 
-## Le logiciel libre comme technocratie / do-ocratie
+## Free software as technocracy / do-ocracy
 
 <div style="margin: auto; width: 65%; padding-top: 4em;">
-<strong>Technocratie</strong>: Manière de gouverner qui consiste à donner le <strong>pouvoir à ceux qui ont des compétences techniques</strong>
+<strong>Technocracy</strong>: A form of governance that consists of giving <strong>power to those with technical skills</strong>
 <br/>
 <br/>
 <br/>
-<strong>Do-ocratie</strong>: Organisation dans laquelle les individus ont du <strong>pouvoir à la mesure de ce qu'ils font</strong>, des tâches qu'ils choisissent et exécutent de manière autonome.
+<strong>Do-ocracy</strong>: An organization in which individuals have <strong>power in proportion to what they do</strong>, the tasks they choose and execute autonomously.
 </div>
 
 <center style="padding-top: 2em;">
-Des formes d'organisation / gouvernance qui ont leur avantages ... et aussi leurs limites.
+Forms of organization / governance that have their advantages ... and also their limits.
 
-<strong>Surtout quand celle⋅eux qui sont impacté⋅es ne peuvent pas nécessairement "faire"...</strong>
+<strong>Especially when those who are impacted cannot necessarily "do"...</strong>
 
-Ça ressemble vachement à une domination au travers d'un outil ...
+That looks an awful lot like domination through a tool ...
 </center>
 
 ---
 
-## Déconstruire la culture techno-élitiste
+## Deconstructing techno-elite culture
 
-Les libristes :
-- *« T'as qu'à contribuer »*
-- *« Pour que les gens s'émancipent, il faut qu'iels sachent coder, utiliser la ligne de commande etc. »*
-- *« `Docker` c'est facile »* <small>(bah non en fait)</small>
-- *« Tu devrais plutôt utiliser BSDFromScratch avec NixPkgs sur un kernel Hurd, j'ai ça pour le cluster Kubernetes de mon site web »*
+The free-software crowd:
+- *"Just contribute"*
+- *"For people to emancipate themselves, they need to know how to code, use the command line etc."*
+- *"`Docker` is easy"* <small>(well no, actually not)</small>
+- *"You should really use BSDFromScratch with NixPkgs on a Hurd kernel, that's what I use for my website's Kubernetes cluster"*
 
 <br/>
 
-Mais ça va plus loin, <strong style="text-decoration-line: underline; text-decoration-thickness: 3px;">les utilisateurices elleux-même ont internalisé l'élitisme</strong> :
-- *« Moi je suis nul·le en informatique »*
-- *« Je suis noob, j'utilise l'interface graphique plutôt que la ligne de commande »*
-- "L'outil a forcément raison" (Anecdote Valérie de la compta de Coopaname : *« Ça me dit que j'ai pas le droit, donc c'est que j'ai pas le droit »* <small>Spoiler: elle aurait dû, en fait, avoir le droit</small>)
+But it goes further, <strong style="text-decoration-line: underline; text-decoration-thickness: 3px;">the users themselves have internalized the elitism</strong>:
+- *"I'm useless at computing"*
+- *"I'm a noob, I use the graphical interface instead of the command line"*
+- "The tool must be right" (Anecdote about Valérie from accounting at Coopaname: *"It tells me I'm not allowed, so I must not be allowed"* <small>Spoiler: actually, she should have been allowed</small>)
 
 <br/><br/>
 <center>
-De manière générale, <strong>l'informatique est vécue comme magique</strong>
+Generally speaking, <strong>computing is experienced as magic</strong>
 
-et sutout, <strong style="text-decoration-line: underline; text-decoration-thickness: 3px;">les personnes se disent non-expertes</strong> (voir s'auto-flagellent),  <strong style="text-decoration-line: underline; text-decoration-thickness: 3px;">donc non-légitime à critiquer / remettre en question l'outil</strong>
+and above all, <strong style="text-decoration-line: underline; text-decoration-thickness: 3px;">people declare themselves non-experts</strong> (even flagellate themselves), <strong style="text-decoration-line: underline; text-decoration-thickness: 3px;">therefore not legitimate to criticize / question the tool</strong>
 </center>
 
 ---
 
-## Être prolétaire vs Être artisan
+## Being a proletarian vs being a craftsperson
 
-Les outils informatiques sont **des outils de production**
+Computing tools are **means of production**
 
-Ils définissent **certaines règles de la société** (ex. plateformes sociales)
+They define **certain rules of society** (e.g. social platforms)
 
-ou **comment faire son métier** (ex. logiciel de comptabilité) (voir aussi [*Code is law* -- Lawrence Lessig](https://framablog.org/2010/05/22/code-is-law-lessig/))
+or **how you do your job** (e.g. accounting software) (see also [*Code is law* -- Lawrence Lessig](https://framablog.org/2010-05-22/code-is-law-lessig/))
 
-**L'outil conditionne la manière qu'on a de l'utiliser, de travailler, de penser**
+**The tool conditions the way we use it, work, and think**
 
-- Avoir juste le droit d'utiliser l'outil, et sans la légitimé de le critiquer, <strong style="text-decoration-line: underline; text-decoration-thickness: 3px;">c'est être prolétaire de l'informatique</strong>
-- C'est accepter de s'adapter à un outil qui n'est pas adapté
-- C'est accepter la souffrance engendré par l'outil
-- C'est nier l'expertise qu'on a sur l'utilisation et le besoin
+- Having only the right to use the tool, without the legitimacy to criticize it, <strong style="text-decoration-line: underline; text-decoration-thickness: 3px;">that is being a proletarian of computing</strong>
+- It is accepting to adapt to a tool that is not adapted
+- It is accepting the suffering caused by the tool
+- It is denying the expertise you have about usage and need
 
 
 <div style="width: 75%; text-align: center; margin: auto; padding-top: 2em;">
-Les premières personnes à savoir comment un outil devrait fonctionner,<br/>
-ce sont les personnes qui l'utilisent.
+The first people who know how a tool should work<br/>
+are the people who use it.
 <br/>
     <br/>
 <strong>
-    S'émanciper c'est avoir le pouvoir sur son outil : <span style="text-decoration-line: underline; text-decoration-thickness: 3px;" >être artisan</span>,<br/>
-    comprendre comment il fonctionne,<br/>
-    et savoir dire comment il devrait fonctionner
+    To emancipate yourself is to have power over your tool: <span style="text-decoration-line: underline; text-decoration-thickness: 3px;" >being a craftsperson</span>,<br/>
+    understanding how it works,<br/>
+    and knowing how to say how it should work
 </strong>
 </div>
 
@@ -987,72 +989,72 @@ ce sont les personnes qui l'utilisent.
 <br/>
 <center style="font-size: 1.2em;">
     <h2>
-        Étape 1
+        Step 1
     </h2>
-<h3>Fuck le techno-élitisme</h3>
+<h3>Fuck techno-elitism</h3>
 <br/>
 
-C'est mon outil de travail
+This is my tool of work
 
-Je sais comment je l'utilise, j'ai le droit de savoir comment il fonctionne
+I know how I use it, I have the right to know how it works
 
-<strong>Je suis pas dev, mais <span style="text-decoration-line: underline; text-decoration-thickness: 3px;" >j'ai le droit d'avoir un regard critique sur mon outil</span></strong>
+<strong>I'm not a dev, but <span style="text-decoration-line: underline; text-decoration-thickness: 3px;" >I have the right to take a critical look at my tool</span></strong>
 
-<strong>Je suis pas dev, mais <span style="text-decoration-line: underline; text-decoration-thickness: 3px;" >je suis légitime à dire comment je pense qu'il devrait fonctionner</span></strong>
+<strong>I'm not a dev, but <span style="text-decoration-line: underline; text-decoration-thickness: 3px;" >I am legitimate to say how I think it should work</span></strong>
 
-<strong>Je suis pas dev, mais <span style="text-decoration-line: underline; text-decoration-thickness: 3px;" >j'ai le droit de m'attendre à ce que mon avis soit pris en compte</span></strong>
+<strong>I'm not a dev, but <span style="text-decoration-line: underline; text-decoration-thickness: 3px;" >I have the right to expect my opinion to be taken into account</span></strong>
 
-C'est pas aux humain·es de s'adapter à l'outil
+It's not up to humans to adapt to the tool
 
-C'est à l'outil d'être adapté aux les humain·es
+It's up to the tool to be adapted to humans
 </center>
 
 ---
 
-## Faire société : le pouvoir aux utilisateur⋅ices
+## Making society: power to the users
 
-- Croire que les gens vont s'émanciper en les transformant en développeur⋅euse est une vision libérale, individualiste, complètement perchée
-- L'émancipation, c'est collectif, ça demande de **travailler ensemble, de faire société**
-- **Les utilisateur⋅ices devraient avoir le pouvoir sur l'outil, au travers des développeur⋅euses**
-- Les développeur⋅euses ne peuvent pas être des bénévoles qui échangent leur temps libre contre du pouvoir
-- **Casser les frontières : devs et users devraient être des collègues, des amis, des camarades de luttes**
+- Believing people will emancipate themselves by turning them into developers is a liberal, individualist, completely delusional vision
+- Emancipation is collective, it requires **working together, making society**
+- **Users should have power over the tool, through the developers**
+- Developers cannot be volunteers trading their free time for power
+- **Break the boundaries: devs and users should be colleagues, friends, comrades in struggle**
 
 
 <center>
 <img src="https://md.globenet.org/uploads/296fd933-3bb2-4643-8598-d07427be633e.png" style="height: 17em;" />
 </center>
 
-- Toute une culture à inventer. Une bonne vibe dans des projets-communautés comme [YesWiki](https://yeswiki.net/), [TiBillet](https://tibillet.coop/)
-- (Pour que tout ça arrive, encore faut-il que les users se sentent légitimes, et que les devs soient proactifs...)
+- A whole culture to invent. A good vibe in project-communities like [YesWiki](https://yeswiki.net/), [TiBillet](https://tibillet.coop/)
+- (For all this to happen, users still need to feel legitimate, and devs need to be proactive...)
 
 
 ---
 
-## Arrêter de sacraliser la technique, et plutôt sacraliser l'humain
+## Stop sacralizing technology, start sacralizing humans
 
-<em>« Un système est le reflet de la structure du collectif qui l'a concu. »</em> ([loi de Conway](https://fr.wikipedia.org/wiki/Loi_de_Conway))
+*"A system is the reflection of the structure of the collective that designed it."* ([Conway's law](https://en.wikipedia.org/wiki/Conway%27s_law))
 
 <br/>
 <center>
-Les plateformes de dev actuelles sont <strong>centrées sur la technique</strong> :<br/>
-le code, les issues, les PR, les pipelines
+Current dev platforms are <strong>centered on the technical</strong>:<br/>
+the code, the issues, the PRs, the pipelines
 
 <br/>
 
-Quid de plateformes qui seraient centrées sur
-<strong>les usages, les besoins, les retours d'expérience, le design, prendre des décisions collectivement, ... ?</strong>
+What about platforms centered on
+<strong>use cases, needs, feedback and experience, design, making decisions collectively, ... ?</strong>
 </center>
 <br/>
 
-(Toute une culture à inventer...)
+(A whole culture to invent...)
 
-Arrêter de faire l'autruche sur le modèle économique
-- Le plus gros coût d'un projet, ce n'est pas son développement, c'est le travail invisible de maintenance
-    - (tiens-donc ça rappellerait pas les luttes féministes ça ?)
-- Au diable la logique "projet"
-- Certains outils sont tellement essentiels qu'ils devraient être financés au même titre qu'un service public
+Stop burying your head in the sand about the business model
+- The biggest cost of a project is not its development, it is the invisible work of maintenance
+    - (hmm, doesn't that somehow echo feminist struggles?)
+- To hell with "project" logic
+- Some tools are so essential they should be funded like a public service
 - ...
-- (Mais est-ce que tout ça peut exister dans un monde capitaliste et turbolibéral ?)
+- (But can any of this exist in a capitalist and neo-liberal world?)
 
 ---
 
@@ -1062,25 +1064,25 @@ Arrêter de faire l'autruche sur le modèle économique
 <img src="https://md.globenet.org/uploads/86ae9535-a8c0-4def-b45f-e6dc32fd468d.png" style="height: 2.5em;" />
 </center>
 
-**Le logiciel libre né il y a 40 ans. Il est obsolète politiquement. Depuis 10-15 ans au moins.** (Allo)
+**Free software was born 40 years ago. It is politically obsolete. For at least 10-15 years.** (Hello?)
 
-**Le logiciel libre, la social-démocratie (social-technocratie?) numérique ?**
-- Pas censé être une finalité en soi, juste un marche-pied vers des "vrais communs"
-- À trop accepter d'être copain ou phagocyté par le capital / les GAFAMs, il n'y a plus aucune substance politique ou émancipatrice
-- Dominé par les mecs blancs cis hétéro, une bonne partie à côté de la plaque sur les questions de genre, d'antivalidisme, d'inclusivité... "La technologie est neutre" (au secours)
-- Les oeillères de la pureté militante stérile empêchent d'avancer <small>(... cf. SSPL, schisme autour de la charte CHATONS, licences post-libres, ...)</small>
+**Free software: the digital social-democracy (social-technocracy)?**
+- Not supposed to be an end in itself, just a stepping stone towards "real commons"
+- By accepting too much to be buddy-buddy with or engulfed by capital / the GAFAM, it has no political or emancipatory substance left
+- Dominated by white cis straight men, many of them off the mark on gender, anti-ableism, inclusivity... "Technology is neutral" (help)
+- The blinders of sterile activist purity prevent progress <small>(... cf. SSPL, the schism around the CHATONS charter, post-free licenses, ...)</small>
 
 <br/>
 
-**Il est grand temps de trouver un autre ancrage (une charte ?..) pour un alternumérisme "éthique", "convivial", "bienveillant", inclusif, écolo, acceptable, bienveillant, émancipateur, libertaire, ...**
-- gouvernance transparente, horizontale, *collective*, ***avec*** les utilisateur⋅ices
-- respect de tous les humains impactés
-- accessible, internationalisé, ...
-- soutenable, utilisation raisonnable des ressources
-- sans interfaces trompeuses ou autre fonctionnalités toxiques
+**It is high time to find another anchor (a charter? ..) for an "ethical", "convivial", "caring", inclusive, eco-friendly, acceptable, kind, emancipatory, libertarian (anarchist) alt-tech ...**
+- transparent, horizontal, *collective* governance, ***with*** the users
+- respect for all impacted humans
+- accessible, internationalized, ...
+- sustainable, reasonable use of resources
+- no deceptive interfaces or other toxic features
 - ...
 
-**De l'argent ? 👏👏👏🎵 Il y'en a ! 👏👏👏🎶 Mais il est fléché vers l'IA ! 👏👏👏🎵**
+**Money? 👏👏👏🎵 There is some! 👏👏👏🎶 But it is all earmarked for AI! 👏👏👏🎵**
 
 
 
@@ -1095,7 +1097,7 @@ Arrêter de faire l'autruche sur le modèle économique
 <center>
 <img src="https://md.globenet.org/uploads/2cfaac48-5f42-4a0f-9b53-3bfd1a08cb9d.png" style="height: 12em;" />
 
-<h4>URL des slides : <a href="https://link.infini.fr/imposture">link.infini.fr/imposture</a></h4>
+<h4>Slides URL: <a href="https://link.infini.fr/imposture">link.infini.fr/imposture</a></h4>
 </center>
 
 <div style="display: flex; margin: 0.5em auto; width: 75%;">
@@ -1106,61 +1108,61 @@ Arrêter de faire l'autruche sur le modèle économique
 
 ---
 
-## Références (1/2)
+## References (1/2)
 
-- [Les drones de combat américains basculent sous Linux](https://linuxfr.org/news/les-drones-de-combat-americains-basculent-sous-linux)
+- [American combat drones switch to Linux](https://linuxfr.org/news/les-drones-de-combat-americains-basculent-sous-linux)
 - [FOSS Dystopia](https://idiomdrottning.org/foss-dystopia)
-- [Conférence gesticulée : Informatique ou libertés ?](https://informatique-ou-libertes.fr/)
-- [Les Communs numériques sont-il condamnés à devenir des « Communs du capital » ?](https://scinfolex.com/2018/06/24/les-communs-numeriques-sont-il-condamnes-a-devenir-des-communs-du-capital/)
-- [Peut-on faire du libre sans vision politique ?](https://www.canalc2.tv/video/15197)
-- [Low tech : face au tout-numérique, se réapproprier les technologies](https://www.ritimo.org/Low-tech-face-au-tout-numerique-se-reapproprier-les-technologies-8264)
-- [Pas de sexisme chez les Libristes ?](https://framablog.org/2013/05/24/pas-de-sexisme-chez-les-libristes/)
+- [Conférence gesticulée: Informatique ou libertés ? (Computing or freedoms?)](https://informatique-ou-libertes.fr/)
+- [Are digital commons doomed to become "commons of capital"?](https://scinfolex.com/2018-06-24/les-communs-numeriques-sont-il-condamnes-a-devenir-des-communs-du-capital/)
+- [Can you do free software without a political vision?](https://www.canalc2.tv/video/15197)
+- [Low tech: reappropriating technology in the face of digital-everything](https://www.ritimo.org/Low-tech-face-au-tout-numerique-se-reapproprier-les-technologies-8264)
+- [No sexism among free-software people?](https://framablog.org/2013-05-24/pas-de-sexisme-chez-les-libristes/)
 - [On FOSSbros](https://adrian.geek.nz/fossbros)
-- [À quoi servent les libristes ?](https://blog.cyphergoat.net/blog/a-quoi-servent-les-libristes/)
-- [Logiciel libre et anarchisme](https://framablog.org/2023/10/09/logiciel-libre-et-anarchisme/)
+- [What are free-software zealots good for?](https://blog.cyphergoat.net/blog/a-quoi-servent-les-libristes/)
+- [Free software and anarchism](https://framablog.org/2023-10-09/logiciel-libre-et-anarchisme/)
 - [The Telekommunist Manifesto](https://media.telekommunisten.net/manifesto.pdf)
-- [Le logiciel libre : simple, basique](https://bzg.fr/le-logiciel-libre-simple-basique/)
-- [Forum CHATONS - Faut-il des exceptions à la clause 100% libre ?](https://forum.chatons.org/t/faut-il-des-exceptions-pour-la-clause-100-libre/5015) et aussi [celui-ci](https://forum.chatons.org/t/que-vous-soyez-dans-le-brouillard-ou-profondement-contre-le-texte-au-vote/5162) et aussi [ce pad](https://pad.sans-nuage.fr/p/whishlist-exceptions)
-- [Compte-rendu du Forum ouvert « Faut-il en finir avec le Libre ? »](https://dérivation.fr/compte-rendu-du-forum-ouvert-faut-il-en-finir-avec-le-libre/)
-- [Technoféminisme - Comment le numérique aggrave les inégalités](https://www.grasset.fr/livre/technofeminisme-9782246828822/)
+- [Free software: simple, basic](https://bzg.fr/le-logiciel-libre-simple-basique/)
+- [CHATONS forum - Should there be exceptions to the 100% free clause?](https://forum.chatons.org/t/faut-il-des-exceptions-pour-la-clause-100-libre/5015) and also [this one](https://forum.chatons.org/t/que-vous-soyez-dans-le-brouillard-ou-profondement-contre-le-texte-au-vote/5162) and also [this pad](https://pad.sans-nuage.fr/p/whishlist-exceptions)
+- [Report of the open forum "Should we be done with Free (software)?"](https://dérivation.fr/compte-rendu-du-forum-ouvert-faut-il-en-finir-avec-le-libre/)
+- [Technofeminism - How digital aggravates inequalities (Technoféminisme)](https://www.grasset.fr/livre/technofeminisme-9782246828822/)
 
 ---
 
-## Références (2/2)
+## References (2/2)
 
-- [Dépasser le fonctionnement en silo, la "tragédie du LSD, Libre, Solidaire et Durable"](http://www.cooperations.infini.fr/spip.php?article11428)
-- [Outil convivial](https://fr.wikipedia.org/wiki/Outil_convivial)
-- [Manifest Cyborg](https://fr.wikipedia.org/wiki/Manifeste_cyborg)
-- [Post Open-Source](https://www.boringcactus.com/2020/08/13/post-open-source.html)
+- [Beyond working in silos: the "tragedy of LSD", Free, Solidary, Sustainable](http://www.cooperations.infini.fr/spip.php?article11428)
+- [Convivial tools (Outil convivial)](https://en.wikipedia.org/wiki/Tools_for_Conviviality)
+- [A Cyborg Manifesto](https://en.wikipedia.org/wiki/A_Cyborg_Manifesto)
+- [Post Open-Source](https://www.boringcactus.com/2020-08-13/post-open-source.html)
 - [Copyfarleft](https://wiki.p2pfoundation.net/Copyfarleft)
-- [Licence anti-capitaliste](https://anticapitalist.software/acsl_french)
+- [Anti-Capitalist Software License](https://anticapitalist.software/)
 - [The exploitation paradox in open source](https://lwn.net/Articles/1058031/)
-- [Pour un numérique acceptable et d'intérêt général](https://techologie.net/episodes/80-pour-un-numerique-acceptable-et-dinteret-general/)
-- [Le numérique acceptable](https://louisderrac.com/numerique-acceptable/)
-- [Vers un design convivial des communs numériques](https://www.conviviel.org/manifeste/)
-- [Le manifest de La Spirale](https://spiralecoop.notion.site/Manifeste-de-la-spirale-cc2e27bc71224c4aad049435bc0ee29b)
-- [Coup de gueule sur LinkedIn à propos des entreprises qui "consomment" le libre](https://www.linkedin.com/posts/guillaume-ch%C3%A9ramy-%F0%9F%90%A7-01039226_glissade-du-jour-o%C3%B9-coup-de-gueule-activity-7401575872908128258-469k)
-- [Les Communs numériques sont-il condamnés à devenir des « Communs du capital » ?](https://scinfolex.com/2018/06/24/les-communs-numeriques-sont-il-condamnes-a-devenir-des-communs-du-capital/)
-- [Collectif Designers Éthiques](https://designersethiques.org/)
-- [Collectif Limites Numériques](https://limitesnumeriques.fr/)
+- [For an acceptable digital in the general interest (Pour un numérique acceptable et d'intérêt général)](https://techologie.net/episodes/80-pour-un-numerique-acceptable-et-dinteret-general/)
+- [The acceptable digital (Le numérique acceptable)](https://louisderrac.com/numerique-acceptable/)
+- [Towards a convivial design of digital commons (Vers un design convivial des communs numériques)](https://www.conviviel.org/manifeste/)
+- [The manifesto of La Spirale](https://spiralecoop.notion.site/Manifeste-de-la-spirale-cc2e27bc71224c4aad049435bc0ee29b)
+- [LinkedIn rant about companies that "consume" free software](https://www.linkedin.com/posts/guillaume-ch%C3%A9ramy-%F0%9F%90%A7-01039226_glissade-du-jour-o%C3%B9-coup-de-gueule-activity-7401575872908128258-469k)
+- [Are digital commons doomed to become "commons of capital"?](https://scinfolex.com/2018-06-24/les-communs-numeriques-sont-il-condamnes-a-devenir-des-communs-du-capital/)
+- [Collectif Designers Éthiques (Ethical Designers collective)](https://designersethiques.org/)
+- [Collectif Limites Numériques (Digital Limits collective)](https://limitesnumeriques.fr/)
 
 
 ---
 
-## Quelques exemples de licences post-libre
+## A few examples of post-free licenses
 
 
-- [Creative Common "sans utilisation commerciale"](https://creativecommons.org/2016/09/09/why-were-fighting-to-protect-noncommercial-uses/)
-- [Licence Coopyleft](https://wiki.coopcycle.org/en:license) → droit d'utilisation réservé aux coopératives (et individus)
-- [Licence Anti-Capitaliste](https://anticapitalist.software/) → droit d'utilisation, sauf pour le capital
+- [Creative Commons "non-commercial"](https://creativecommons.org/2016-09-09/why-were-fighting-to-protect-noncommercial-uses/)
+- [Coopyleft license](https://wiki.coopcycle.org/en:license) → right of use reserved to cooperatives (and individuals)
+- [Anti-Capitalist Software License](https://anticapitalist.software/) → right of use, except for capital
 - [i'm so tired license](https://olmewe.com/notes/istsl/)
-- [Licence Hyppocratic](https://firstdonoharm.dev/) → interdire les trucs déguelasses : atteintes aux droits de l'homme, écocides, exploitation des travailleur·euse·s, ...
-- [Licence Non-violente (NPL)](https://thufie.lain.haus/NPL.html) et CNPL
-- [Licenses à réciprocité](https://scinfolex.com/2014/09/22/comprendre-le-principe-des-licences-a-reciprocite-en-5-minutes/)<br/>
-  - [Peer Production License](https://scinfolex.com/2012/11/10/peer-production-licence-une-licence-concue-pour-les-biens-communs/) → commercialisation possible seulement en échange d'une contribution financière
+- [Hippocratic License](https://firstdonoharm.dev/) → forbid disgusting stuff: human rights violations, ecocide, worker exploitation, ...
+- [Non-Violent License (NPL)](https://thufie.lain.haus/NPL.html) and CNPL
+- [Reciprocity licenses](https://scinfolex.com/2014-09-22/comprendre-le-principe-des-licences-a-reciprocite-en-5-minutes/)<br/>
+  - [Peer Production License](https://scinfolex.com/2012-11-10/peer-production-licence-une-licence-concue-pour-les-biens-communs/) → commercialization possible only in exchange for a financial contribution
   - CopyFair
 
 
-Discussion générale:
-- [Post open-source](https://www.boringcactus.com/2020/08/13/post-open-source.html)
+General discussion:
+- [Post open-source](https://www.boringcactus.com/2020-08-13/post-open-source.html)
 - [Copyfarleft](https://wiki.p2pfoundation.net/Copyfarleft)

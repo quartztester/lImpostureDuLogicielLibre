@@ -1,9 +1,17 @@
-# L'imposture du logiciel libre
+# The imposture of free software
 
-## Le logiciel libre sans convergence des luttes, c'est de la techno-branlette
+## Free software without convergence of struggles is just techno-wanking
 
-- URL des slides : https://link.infini.fr/imposture
-- URL de la captation : https://videos-libr.es/w/vDxFaTyBEj73Jpk8wMAiSR
-- Sources : https://github.com/alexAubin/lImpostureDuLogicielLibre
+- Slides URL: https://link.infini.fr/imposture
+- Recording URL: https://videos-libr.es/w/vDxFaTyBEj73Jpk8wMAiSR
+- Original sources (French): https://github.com/alexAubin/lImpostureDuLogicielLibre
 
-Les slides ont été générés via le mode "présentation" de Hedgedoc (avec pas mal de tweak CSS)
+The slides were generated via HedgeDoc's "presentation" mode (with quite a bit of CSS tweaking).
+
+---
+
+This is a fork containing an English translation of Aleks's original French
+slides (`slides.md`), made by an AI assistant on request. The original
+authorship, links and license (CNPL) are preserved; the translation is
+shared under the same license. French-specific wordplay (acronym jokes,
+"libéral/libertaire") is adapted or footnoted inline.
