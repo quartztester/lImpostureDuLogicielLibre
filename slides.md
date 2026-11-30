@@ -124,7 +124,7 @@ slideOptions:
 ## About me
 
 <center>
-    <img src="https://md.globenet.org/uploads/9ecf9821-a945-4212-8a84-128cfa90f235.png" style="width: 12em;"/>
+    <img src="img_en/9ecf9821-a945-4212-8a84-128cfa90f235.png" style="width: 12em;"/>
     <img src="https://md.globenet.org/uploads/246f74ab-55f8-4024-92e3-6d14a46a47f4.png" style="height: 7em;"/>
     <img src="https://md.globenet.org/uploads/3c39b5df-1f5a-4ddf-8bdb-a48ddb29514f.png" style="height: 7em;"/>
     <img src="https://md.globenet.org/uploads/07eaa1fc-589a-48b5-af57-e2e0cf6c1ee9.png" style="height: 7em;"/>
@@ -247,7 +247,7 @@ You can <small>(if you have the means)</small> fork to get rid of a vendor that 
 ## Open source: was "free" already too political?
 
 <center style="padding-top: 1em;">
-    <img src="https://md.globenet.org/uploads/3ee70359-aea0-497a-b114-44d6c27fff23.jpeg" style="height: 9em;" />
+    <img src="img_en/3ee70359-aea0-497a-b114-44d6c27fff23.jpg" style="height: 9em;" />
     <img src="https://md.globenet.org/uploads/ce241c85-4275-4ab0-9142-c52d1e8723f4.png" style="height: 9em; padding-left: 1em;" />
 </center>
 
@@ -273,7 +273,7 @@ An AGPL-licensed project that promotes reactionary Catholic ideas — is it free
 ## The impossible business model?
 
 <center>
- <img src="https://md.globenet.org/uploads/40b2dca0-e7ed-40cc-abd5-8f60deaa1993.png" style="height: 9em;" />
+ <img src="img_en/40b2dca0-e7ed-40cc-abd5-8f60deaa1993.png" style="height: 9em;" />
 </center>
 
 - **Paid features** ("open core"): non-free stuff → furrowed brows from the free software crowd
@@ -295,7 +295,7 @@ An AGPL-licensed project that promotes reactionary Catholic ideas — is it free
 
 <div style="display: flex;">
 <div style="width: 75%; margin: auto;">
-   <img src="https://md.globenet.org/uploads/ab824220-e553-4983-ad9a-f2f7c87f7251.png" width="100%"/>
+   <img src="img_en/ab824220-e553-4983-ad9a-f2f7c87f7251.jpg" width="100%"/>
 </div>
 <div>
     <br/><br/>
@@ -373,7 +373,7 @@ You could almost say their empire <br/>was built *thanks to* free software ...
 - **[Chromium](https://en.wikipedia.org/wiki/Chromium)/Chrome and [Android](https://en.wikipedia.org/wiki/Android) are free software, cornerstones of the Google empire**
 
 <center>
-    <img src="https://md.globenet.org/uploads/282e5e32-adf1-4af2-ad7b-2056ef8a9e81.png" style="height: 6em;" />
+    <img src="img_en/282e5e32-adf1-4af2-ad7b-2056ef8a9e81.jpg" style="height: 6em;" />
 </center>
 
 
@@ -396,7 +396,7 @@ You could almost say their empire <br/>was built *thanks to* free software ...
 
 
 <center>
-<img src="https://md.globenet.org/uploads/81f85f68-3b2a-4d9a-a66e-d155f0b1a882.png"  style="height: 15em;" />
+<img src="img_en/81f85f68-3b2a-4d9a-a66e-d155f0b1a882.png"  style="height: 15em;" />
     <div style="width: 150px; display: inline-block;"> </div>
 <img src="https://md.globenet.org/uploads/2ff7e9b9-1c09-4485-b2eb-dd98a03526a2.png" style="height: 15em;" />
 </center>
@@ -491,7 +491,7 @@ In a society that is racist, capitalist, sexist and reactionary on every front, 
 <img src="https://md.globenet.org/uploads/455ba080-8fb3-427f-85bc-6126cb80062e.png" style="height: 12em;" />
 <br/>
 <img src="https://md.globenet.org/uploads/90bac76c-6400-4a6d-9214-e97429744130.jpg" style="height: 10em;"/>
-<img src="https://md.globenet.org/uploads/f1146fb2-bff0-46b2-b20b-c759906f1429.jpg" style="height: 10em;" />
+<img src="img_en/f1146fb2-bff0-46b2-b20b-c759906f1429.jpg" style="height: 10em;" />
 <br/>
 
 <strong>More like "Free Software, Free Silicon Valley Engineers", am I right?</strong>
@@ -505,7 +505,7 @@ In a society that is racist, capitalist, sexist and reactionary on every front, 
     and yet it hides the forest of digital emancipation</h2>
 
 
- <img src="https://md.globenet.org/uploads/6ea6e724-84bd-4dd7-8ea4-614feba6c345.png" style="height: 25em;" />
+ <img src="img_en/6ea6e724-84bd-4dd7-8ea4-614feba6c345.jpg" style="height: 25em;" />
 </center>
 
 ---
@@ -686,7 +686,7 @@ or alternatively
 <center>
 See also: <a href="http://www.cooperations.infini.fr/spip.php?article11428">Beyond working in silos: the "tragedy of LSD" — Free, Solidary, Sustainable (Libre, Solidaire, Durable)</a>
 <br/>
-<img src="https://md.globenet.org/uploads/58fbfd3b-1513-45f3-95ec-33a92d6205f0.jpeg" style="height: 9em;" />
+<img src="img_en/58fbfd3b-1513-45f3-95ec-33a92d6205f0.jpg" style="height: 9em;" />
 </center>
 
 ---
@@ -704,7 +704,7 @@ Digital emancipation is **a systemic question**, far beyond purely "software" or
   - Well actually, if leaving a hegemony were easy, the problem wouldn't exist
 
 <center style="padding: 30px 0;">
-<img src="https://md.globenet.org/uploads/403497b8-caa4-48a9-9051-e1c13d1c6f56.jpg" style="height: 12em;"/>
+<img src="img_en/403497b8-caa4-48a9-9051-e1c13d1c6f56.jpg" style="height: 12em;"/>
 </center>
 
 <center>
@@ -795,14 +795,14 @@ Apparently, "displaying a trans flag on March 31st" = "pushing a political ideol
 
 
 <img src="https://md.globenet.org/uploads/98221104-d600-4968-ab23-a99e818c9e89.gif" style="position: absolute; bottom: 3em; left: 35em; height: 9em;" />
-<img src="https://md.globenet.org/uploads/d01542b9-c799-4729-b4f5-9344b31bc047.png" style="position: absolute; transform: rotate(-20deg); bottom: 10em; left: 9em; width: 40em;" />
+<img src="img_en/d01542b9-c799-4729-b4f5-9344b31bc047.png" style="position: absolute; transform: rotate(-20deg); bottom: 10em; left: 9em; width: 40em;" />
 
 
 
 ---
 
 <center  style="padding-top: 2em;">
-<img src="https://md.globenet.org/uploads/e821f2a0-7ff9-4e9d-aa52-ecaaec4a6741.jpeg" style="height: 25em;" />
+<img src="img_en/e821f2a0-7ff9-4e9d-aa52-ecaaec4a6741.jpg" style="height: 25em;" />
 </center>
 
 ---
@@ -811,9 +811,9 @@ Apparently, "displaying a trans flag on March 31st" = "pushing a political ideol
 
 
 <center style="padding-top: 3em;">
-<img src="https://md.globenet.org/uploads/07f8115e-ab19-47cd-8b38-f31076c5f9f5.png" style="height: 17em;" />
+<img src="img_en/07f8115e-ab19-47cd-8b38-f31076c5f9f5.png" style="height: 17em;" />
 <span style="display: inline-block; width: 100px;"></span>
-<img src="https://md.globenet.org/uploads/90ef0c11-4c90-4d2d-b3b0-07879dd421bd.png" style="height: 17em;" />
+<img src="img_en/90ef0c11-4c90-4d2d-b3b0-07879dd421bd.png" style="height: 17em;" />
 </center>
 <div style="padding-left: 350px;"><small>(visual idea <a href="https://louisderrac.com/conferences/libre-acceptable/">stolen from Louis Derrac</a>)</small></div>
 
@@ -840,7 +840,7 @@ Apparently, "displaying a trans flag on March 31st" = "pushing a political ideol
 
 
 <center>
-    <img src="https://md.globenet.org/uploads/48a2df53-1e9f-4d18-b4dd-572656788056.png" style="height: 25em;" />
+    <img src="img_en/48a2df53-1e9f-4d18-b4dd-572656788056.png" style="height: 25em;" />
 </center>
 
 ---
@@ -1021,7 +1021,7 @@ It's up to the tool to be adapted to humans
 
 
 <center>
-<img src="https://md.globenet.org/uploads/296fd933-3bb2-4643-8598-d07427be633e.png" style="height: 17em;" />
+<img src="img_en/296fd933-3bb2-4643-8598-d07427be633e.png" style="height: 17em;" />
 </center>
 
 - A whole culture to invent. A good vibe in project-communities like [YesWiki](https://yeswiki.net/), [TiBillet](https://tibillet.coop/)
@@ -1089,13 +1089,13 @@ Stop burying your head in the sand about the business model
 ---
 
 <div style="display: flex; margin: 0.5em auto; width: 75%;">
-    <img src="https://md.globenet.org/uploads/2e3113ec-a195-4cc8-a0c5-90aeacf35257.png"  style="height: 6em;" />
+    <img src="img_en/2e3113ec-a195-4cc8-a0c5-90aeacf35257.png"  style="height: 6em;" />
     <div style="display: inline-block; flex-grow: 1;"></div>
-    <img src="https://md.globenet.org/uploads/fb49da48-482d-4bd3-a022-844b748c512a.png" style="height: 6em;" />
+    <img src="img_en/fb49da48-482d-4bd3-a022-844b748c512a.png" style="height: 6em;" />
 </div>
 
 <center>
-<img src="https://md.globenet.org/uploads/2cfaac48-5f42-4a0f-9b53-3bfd1a08cb9d.png" style="height: 12em;" />
+<img src="img_en/2cfaac48-5f42-4a0f-9b53-3bfd1a08cb9d.png" style="height: 12em;" />
 
 <h4>Slides URL: <a href="https://link.infini.fr/imposture">link.infini.fr/imposture</a></h4>
 </center>
