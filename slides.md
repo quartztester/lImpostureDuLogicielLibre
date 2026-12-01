@@ -80,13 +80,13 @@ slideOptions:
 
 <div style="font-size: 1.2em;">
 <p>
-<em>a.k.a: Is free software liberal or anarchist?</em>
+<em>a.k.a: Is free software liberal — or anarchist?</em>
 
 <em>a.k.a: The free software hiding the forest of digital emancipation</em>
 
 <em>a.k.a: Free software everywhere, freedom nowhere</em>
 
-<em>a.k.a: JTFYI from people who treat free software as an end in itself,<br/>fucking hell, what exactly are we defending politically?</em>
+<em>a.k.a: PS to everyone treating free software as an end in itself —<br/>fucking hell, what are we actually defending, politically?</em>
 </p>
 </div>
 
@@ -102,22 +102,22 @@ slideOptions:
 
 ## Why this talk
 
-- **Deep exasperation with everything centered on free software, and with the lack of any political framing**
+- **Deep exhaustion with a scene centered on free software, and with its total absence of political vision**
     - Already called out for at least 8-10 years, usually with kid gloves
     - e.g. Pyg @ RMLL 2018, *Can you do free software without a political vision?*
     - and plenty of others
-- Title is 100% sincere, expect spice
-- **Shake up the consensual coconut tree**: no, free software is not something that will revolutionize society
-- New version of a "beta" talk given in October 2023 to non-technical people @ Coopaname
+- The title is 100% sincere. Expect spice.
+- **Shake the consensus coconut tree**: no, free software is not going to revolutionize society
+- New take on the "beta" I gave to a non-technical crowd @ Coopaname in October 2023
 
 <br/>
 <br/>
 <br/>
 <br/>
 
-- I assume you are already aware of the stakes
-- ... and that you think (or not?) that free software is fundamentally political
-- **No, my point is not to say we should stop doing free software, but that we must go further**
+- I'll assume you already know what's at stake
+- ... and that you believe (or maybe not?) free software is political at its core
+- **To be clear: I'm not saying drop free software — I'm saying we have to go beyond it**
 
 ---
 
@@ -125,20 +125,20 @@ slideOptions:
 
 <center>
     <img src="img_en/9ecf9821-a945-4212-8a84-128cfa90f235.png" style="width: 12em;"/>
-    <img src="https://md.globenet.org/uploads/246f74ab-55f8-4024-92e3-6d14a46a47f4.png" style="height: 7em;"/>
-    <img src="https://md.globenet.org/uploads/3c39b5df-1f5a-4ddf-8bdb-a48ddb29514f.png" style="height: 7em;"/>
-    <img src="https://md.globenet.org/uploads/07eaa1fc-589a-48b5-af57-e2e0cf6c1ee9.png" style="height: 7em;"/>
-    <img src="https://md.globenet.org/uploads/3cd069c9-8e0a-436c-b5f2-22b999b4e884.png" style="height: 7em;"/>
+    <img src="img/246f74ab-55f8-4024-92e3-6d14a46a47f4.png" style="height: 7em;"/>
+    <img src="img/3c39b5df-1f5a-4ddf-8bdb-a48ddb29514f.png" style="height: 7em;"/>
+    <img src="img/07eaa1fc-589a-48b5-af57-e2e0cf6c1ee9.png" style="height: 7em;"/>
+    <img src="img/3cd069c9-8e0a-436c-b5f2-22b999b4e884.png" style="height: 7em;"/>
 </center>
 
 - Aleks, he/him
-- White cisgender straight male engineer in his thirties
-- IT worker in a Parisian worker cooperative, [Coopaname](https://coopaname.coop)
-- Contributor/maintainer of the [YunoHost](https://yunohost.org) project (a Linux distribution to easily manage <small>(in theory)</small> digital services)
+- Cis, white, straight, engineer, thirties
+- IT worker at [Coopaname](https://coopaname.coop), a Parisian worker cooperative
+- Contributor/maintainer of [YunoHost](https://yunohost.org) (a Linux distro for running your own digital services — easily, in theory)
 - Member of [Hackstub](https://hackstub.eu) (hackerspace @ Strasbourg) and [Alsace Réseau Neutre](https://arn-fai.net) / [Sans-nuage](https://)
 - I like stickers, memes and opossums
-- Self-radicalized around age 18 by the parliamentary debates on Hadopi
-- Formerly a turbo-free-software zealot
+- Self-radicalized politically at 18, watching the Hadopi debates in parliament
+- Reformed turbo-free-software nerd
 
 
 
@@ -150,11 +150,11 @@ slideOptions:
 
 <div style="display: flex; margin: auto; width: 90%;">
     <div>
-        <img src="https://md.globenet.org/uploads/bcfccd8e-d976-412a-ad27-9b28d96246e6.png" style="height: 10em; padding-right: 1em;" />
+        <img src="img/bcfccd8e-d976-412a-ad27-9b28d96246e6.png" style="height: 10em; padding-right: 1em;" />
     </div>
     <div>
     <center>
-        <img src="https://md.globenet.org/uploads/416db157-1a89-4292-97a4-d40a13244117.png"  style="width: 12em; padding-bottom: 1em;" />
+        <img src="img/416db157-1a89-4292-97a4-d40a13244117.png"  style="width: 12em; padding-bottom: 1em;" />
     </center>
     <ol start="0" style="padding-right: 30px;">
         <li>the freedom to <strong>use</strong> the program, for any purpose;</li>
@@ -164,20 +164,20 @@ slideOptions:
     </ol>
     </div>
     <div>
-        <img src="https://md.globenet.org/uploads/dcdbbc12-f8f9-49c9-9ce8-8d7b8e96012a.png"  style="height: 10em;" />
+        <img src="img/dcdbbc12-f8f9-49c9-9ce8-8d7b8e96012a.png"  style="height: 10em;" />
     </div>
 </div>
 
 <br/>
 <br/>
 
-- Emerges in the 80s-90s: back then, **if you owned a computer, you \*were\* a developer**
-- **"Legal hack"**: turning intellectual property against itself in the hope of creating a sort of "commons"
-- In practice, formalized in licenses (GPL, MIT, BSD, Apache, ...) adopted by authors
-- **Binary**: if it respects those 4 freedoms, it's free, therefore it's ethical, Good™ (otherwise → it's proprietary, therefore it's Evil™)
+- Born in the 80s-90s, when **if you owned a computer, you \*were\* a developer**
+- **A legal hack**: turning intellectual property against itself to grow a sort of "commons"
+- In practice it means licenses (GPL, MIT, BSD, Apache, ...) that authors sign up to
+- **Binary logic**: respects the 4 freedoms → free → ethical → Good™. Proprietary → Evil™.
 
 <center style="padding-top: 1em;">
-    <strong>→ But do people actually turn to free software for "the 4 freedoms"?</strong>
+    <strong>→ Be honest: do people switch to free software <em>for</em> the 4 freedoms?</strong>
 </center>
 
 ---
@@ -186,18 +186,18 @@ slideOptions:
 
 <table style="width: 100%; text-align: center;">
 <tr>
-<td style="width: 50%; text-align: center; border: none;"><strong style="background-color: #ddd; padding: 0.5em;">What people come to free software looking for</strong></td>
+<td style="width: 50%; text-align: center; border: none;"><strong style="background-color: #ddd; padding: 0.5em;">What people actually come looking for</strong></td>
 <td style="width: 50%; text-align: center; border: none;"><strong style="background-color: #ddd; padding: 0.5em;">The intention, the political ambition (?)</strong></td>
 </tr>
 <tr>
 <td style="width: 50%; text-align: center; border: none;">
-An alternative digital world<br/>
-Computing that doesn't take the piss,<br/>that doesn't trigger an update right when you shut down the laptop,<br/>free of charge, that "gives back control", "ethical", "respectful"...
+An alternative to big tech<br/>
+Computing that doesn't take the piss —<br/>no update firing just as you shut the laptop down<br/>Free, "gives back control", "ethical", "respectful"...
 </td>
 <td style="width: 50%; text-align: center; border: none;">
-<img src="https://md.globenet.org/uploads/a5dd12e8-86aa-47c7-8412-2cdeed17054a.jpeg" style="height: 9em;" />
-<img src="https://md.globenet.org/uploads/d8717aed-c192-4865-a17f-1aacffb73297.jpg" style="height: 9em;" />
-<img src="https://md.globenet.org/uploads/574d7dc3-8bfe-4f3b-b7bb-3a819cc04c8b.png" style="height: 7em;" />
+<img src="img/a5dd12e8-86aa-47c7-8412-2cdeed17054a.jpeg" style="height: 9em;" />
+<img src="img/d8717aed-c192-4865-a17f-1aacffb73297.jpg" style="height: 9em;" />
+<img src="img/574d7dc3-8bfe-4f3b-b7bb-3a819cc04c8b.png" style="height: 7em;" />
 <br/>
 "Free software people", "Commons", JDLL, RMLL, CdL, FOSDEM, ...
 </td>
@@ -209,19 +209,19 @@ Computing that doesn't take the piss,<br/>that doesn't trigger an update right w
 <tr>
 <td  style="width: 50%; text-align: center;">
 <center style="padding-bottom: 0.2"><strong>
-Nothing in free software<br/>guarantees any "ethics" or emancipation
+Nothing in free software guarantees<br/>"ethics" or emancipation
 </strong></center>
 <ul>
-<li>If you "can't code", exactly one freedom concerns you: use</li>
+<li>Can't code? Exactly one freedom is yours: #0, use</li>
 <li><a href="https://linuxfr.org/news/les-drones-de-combat-americains-basculent-sous-linux">American combat drones running Linux</a>, social control, ... ?</li>
-<li>GAFAM built thanks to free software</li>
-<li>Nothing prevents coding toxic features</li>
+<li>Big tech built <em>on</em> free software</li>
+<li>Nothing stops anyone shipping toxic features</li>
 <li>Shitty accessibility? (cf <a href="https://cstrobbe.gitlab.io/Liberte0/">collectif Liberté 0</a>)</li>
 <li>Self-exploitation, dictator-volunteers</li>
-<li>"If you don't like it, just contribute or fork"</li>
+<li>"Don't like it? Contribute or fork"</li>
 </ul>
 </td>
-<td style="width: 50%; text-align: center;"><img src="https://md.globenet.org/uploads/589a3da6-dd33-4a52-a296-b13e7742151b.png" style="height: 13em;" />
+<td style="width: 50%; text-align: center;"><img src="img/589a3da6-dd33-4a52-a296-b13e7742151b.png" style="height: 13em;" />
 </td>
 </tr>
 </table>
@@ -238,7 +238,7 @@ Code transparency
 
 ~Free of charge
 
-You can <small>(if you have the means)</small> fork to get rid of a vendor that goes off the rails or goes out of business
+You can fork <small>(if you have the means)</small> when a vendor goes rogue or goes bust
   - → ~independence
   - → ~longevity
 
@@ -248,13 +248,13 @@ You can <small>(if you have the means)</small> fork to get rid of a vendor that 
 
 <center style="padding-top: 1em;">
     <img src="img_en/3ee70359-aea0-497a-b114-44d6c27fff23.jpg" style="height: 9em;" />
-    <img src="https://md.globenet.org/uploads/ce241c85-4275-4ab0-9142-c52d1e8723f4.png" style="height: 9em; padding-left: 1em;" />
+    <img src="img/ce241c85-4275-4ab0-9142-c52d1e8723f4.png" style="height: 9em; padding-left: 1em;" />
 </center>
 
-Sterilized reappropriation by economic actors
-- also because "free software" made people think too much of gratis = doesn't exactly encourage customers to pay
-- but the root confusion between sources "available" vs sources "open to contribution"
-- open-washing: it's trendy, it sounds ethical without sticking your neck out
+Sterilized, then reappropriated by industry
+- partly because "free" sounded gratis — terrible for selling to customers
+- and there's a real confusion between sources merely "available" and sources "open to contribution"
+- open-washing: trendy, sounds ethical, commits to nothing
 
 <br/>
 <br/>
@@ -265,7 +265,7 @@ Legally: **no difference between free software and open source**
 
 Philosophically: Free = Open source + ✨ Values ✨ <span style="color: red; font-weight: bold;">(= ??? but which ones ???)</span>
 
-An AGPL-licensed project that promotes reactionary Catholic ideas — is it free or not?
+An AGPL project campaigning for reactionary Catholic ideas — free or not?
 </center>
 
 ---
@@ -276,18 +276,18 @@ An AGPL-licensed project that promotes reactionary Catholic ideas — is it free
  <img src="img_en/40b2dca0-e7ed-40cc-abd5-8f60deaa1993.png" style="height: 9em;" />
 </center>
 
-- **Paid features** ("open core"): non-free stuff → furrowed brows from the free software crowd
+- **Paid features** ("open core"): non-free bits → furrowed brows from purists
 
-- **Selling services**: "the big ones pay" for support or development, but only applicable to some projects
+- **Selling services**: the big players pay for support or dev — works for some projects, not most
 
-- **Patronage/sponsorship**: loss of independence
+- **Sponsorship**: independence quietly erodes
 
-- **Donations / grants**: takes a lot of energy, "project" logic when most of the work is maintenance
+- **Donations / grants**: exhausting to chase, and grant logic funds "projects" — when most of the work is maintenance
 
-- **Self-exploitation** (a.k.a volunteering): applicable to small projects, ticking time bomb
-   - [tons of software is maintained by a handful of people, sometimes a single person, sometimes *zero*](https://framatube.org/w/8uNwWJqPe4yKqnYKibD6JB?start=10m55s)
-   - [**`xz-utils`**, disaster barely averted](https://www.youtube.com/watch?v=aoag03mSuXQ) -> one lone dev, drowning and harassed by issues
-   - [**`python-requests`**, or free software as a trap-springboard for a bipolar person](https://kennethreitz.org/essays/2026-03-18-open_source_gave_me_everything_until_i_had_nothing_left_to_give)
+- **Self-exploitation** (a.k.a. volunteering): the default for small projects — a ticking time bomb
+   - [huge amounts of software are maintained by a handful of people — sometimes one, sometimes *zero*](https://framatube.org/w/8uNwWJqPe4yKqnYKibD6JB?start=10m55s)
+   - [**`xz-utils`**, catastrophe barely averted](https://www.youtube.com/watch?v=aoag03mSuXQ) → one maintainer, drowning, harassed over issues
+   - [**`python-requests`**: free software as trapdoor for a bipolar developer](https://kennethreitz.org/essays/2026-03-18-open_source_gave_me_everything_until_i_had_nothing_left_to_give)
 
 ---
 
@@ -310,9 +310,9 @@ An AGPL-licensed project that promotes reactionary Catholic ideas — is it free
 </ul>
 <br/>
 <br/>
-<strong>The GAFAM also use free software</strong>
+<strong>Big tech uses free software too</strong>
 
-You could almost say their empire <br/>was built *thanks to* free software ...
+You could almost say their empires <br/>were built *on top of* free software ...
 </div>
 </div>
 
@@ -321,7 +321,7 @@ You could almost say their empire <br/>was built *thanks to* free software ...
 ## 2007: the turning point
 
 - First smartphones, Android developed by Google (free/open source, based on Linux!)
-- Rise of Facebook, online platforms, the "cloud", <strong style="text-decoration-line: underline; text-decoration-thickness: 5px;">thanks to free/open source</strong>
+- Facebook, platforms, the "cloud" rise — <strong style="text-decoration-line: underline; text-decoration-thickness: 5px;">powered by free/open source</strong>
 
 <br/>
 <br/>
@@ -329,13 +329,13 @@ You could almost say their empire <br/>was built *thanks to* free software ...
 <center>
 → <strong>emergence of surveillance capitalism, GAFAM hegemony, ...</strong>
 <br/><br/>
-<img src="https://md.globenet.org/uploads/78562462-889a-4ca6-a233-7dd4fdb1ebb4.jpeg" style="height: 12em;" />
-<img src="https://md.globenet.org/uploads/60f8601f-9684-449b-9d03-fea8eef727c7.jpeg" style="height: 12em;" />
-<img src="https://md.globenet.org/uploads/916a090d-5c1b-4e19-ab4e-f992129227f2.png" style="height: 12em;" />
+<img src="img/78562462-889a-4ca6-a233-7dd4fdb1ebb4.jpeg" style="height: 12em;" />
+<img src="img/60f8601f-9684-449b-9d03-fea8eef727c7.jpeg" style="height: 12em;" />
+<img src="img/916a090d-5c1b-4e19-ab4e-f992129227f2.png" style="height: 12em;" />
 <br/><br/>
-→ The "rules of the game" change: <strong>fewer and fewer programs run "on our machines"</strong>
+→ The rules of the game change: <strong>fewer and fewer programs run on <em>our</em> machines</strong>
 <br/>
-→ <strong>Does it even matter whether they are free or not? How much can we trust third parties ... <br/>Who runs the services? What happens to the data, etc ...</strong>
+→ <strong>Does "free" even matter anymore? How far can we trust third parties?<br/>Who runs the service? What happens to our data?</strong>
 </center>
 
 ---
@@ -343,9 +343,9 @@ You could almost say their empire <br/>was built *thanks to* free software ...
 ## 2014: even Microsoft ends up playing nice
 
 <center>
-<img src="https://md.globenet.org/uploads/8cec61aa-0462-4695-86ac-9f9171c5ce0f.png" style="height: 20em;" />
+<img src="img/8cec61aa-0462-4695-86ac-9f9171c5ce0f.png" style="height: 20em;" />
 
-<img src="https://md.globenet.org/uploads/8b110815-1fc3-4667-a611-970415a7205f.jpeg" style="height: 20em;" />
+<img src="img/8b110815-1fc3-4667-a611-970415a7205f.jpeg" style="height: 20em;" />
 
 <br/>
 
@@ -358,10 +358,10 @@ You could almost say their empire <br/>was built *thanks to* free software ...
 
 ## 202x: free software keeps being engulfed by the GAFAM
 
-- **Google, sponsor number 1 of FOSDEM** (the biggest Free/Open Source conference in Europe)
+- **Google is FOSDEM's #1 sponsor** (Europe's biggest free/open-source conference)
 
 <center>
-    <img src="https://md.globenet.org/uploads/b67f2da5-dd81-4e0d-859a-7d3c7e792d06.png" style="height: 25em;"  />
+    <img src="img/b67f2da5-dd81-4e0d-859a-7d3c7e792d06.png" style="height: 25em;"  />
 
 <strong>Free software everywhere, digital freedoms nowhere?</strong>
 </center>
@@ -370,7 +370,7 @@ You could almost say their empire <br/>was built *thanks to* free software ...
 
 ## 202x: free software keeps being engulfed by the GAFAM
 
-- **[Chromium](https://en.wikipedia.org/wiki/Chromium)/Chrome and [Android](https://en.wikipedia.org/wiki/Android) are free software, cornerstones of the Google empire**
+- **[Chromium](https://en.wikipedia.org/wiki/Chromium)/Chrome and [Android](https://en.wikipedia.org/wiki/Android) are free software — cornerstones of the Google empire**
 
 <center>
     <img src="img_en/282e5e32-adf1-4af2-ad7b-2056ef8a9e81.jpg" style="height: 6em;" />
@@ -379,38 +379,38 @@ You could almost say their empire <br/>was built *thanks to* free software ...
 
 - **Firefox is funded [90% by Google](https://en.wikipedia.org/wiki/Firefox#Google)**
     - ?!?!?
-    - A "free" piece of software? Are Mozilla devs "free" to code any feature they want?
-    - Yet a huge stake in terms of the evolution of the rules/how the web works
+    - Free software... really? Are Mozilla's devs "free" to ship whatever they want?
+    - And the stakes for where the web goes next are enormous
 
-- **Amazon abusing MongoDB without giving anything back** ([1](https://techcrunch.com/2019-01-09/aws-gives-open-source-the-middle-finger/), [2](https://mjtsai.com/blog/2019-01-14/aws-mongodb-and-the-economic-realities-of-open-source/))
-    - Money printer for Amazon in the form of SaaS
-    - MongoDB and Elasticsearch strike back by creating [the SSPL license](https://en.wikipedia.org/wiki/Server_Side_Public_License) (Server-Side Public License, a kind of hardcore AGPL)
-    - ... not considered free
-    - → checkmate, **either big capital exploits "the commons", or you restrict usage (freedom 0) = That'sNotFree™**
+- **Amazon milking MongoDB without giving anything back** ([1](https://techcrunch.com/2019-01-09/aws-gives-open-source-the-middle-finger/), [2](https://mjtsai.com/blog/2019-01-14/aws-mongodb-and-the-economic-realities-of-open-source/))
+    - A money printer for Amazon, sold as SaaS
+    - MongoDB and Elasticsearch strike back with [the SSPL license](https://en.wikipedia.org/wiki/Server_Side_Public_License) (Server-Side Public License — hardcore AGPL, basically)
+    - ... which is refused the "free" label
+    - → checkmate: **either capital exploits the commons, or you restrict use (freedom 0) — and then That'sNotFree™**
 
 - **Microsoft trains its AI on code repositories hosted on GitHub** ...
 
 ---
 
-## Dogmatic bogging-down: the CHATONS charter episode
+## Dogmatic dead end: the CHATONS charter affair
 
 
 <center>
 <img src="img_en/81f85f68-3b2a-4d9a-a66e-d155f0b1a882.png"  style="height: 15em;" />
     <div style="width: 150px; display: inline-block;"> </div>
-<img src="https://md.globenet.org/uploads/2ff7e9b9-1c09-4485-b2eb-dd98a03526a2.png" style="height: 15em;" />
+<img src="img/2ff7e9b9-1c09-4485-b2eb-dd98a03526a2.png" style="height: 15em;" />
 </center>
 
 <center style="padding-top: 0.5em;"><strong>
-    Grey area: recreating interoperability may require <span style="text-decoration-line: underline; text-decoration-thickness: 5px;"> proprietary building blocks</span> !! ... ??
+    Grey area: rebuilding interoperability might require <span style="text-decoration-line: underline; text-decoration-thickness: 5px;">proprietary components</span> !! ... ??
 </strong></center>
 
 **Schism**
-- **Dogmatic purist free-software-ism**: <strong>\*100%\*</strong> free and that's it, even at the cost of excluding use cases, legitimate situations, collectives ...
-- **Emancipatory computing**: free software is not sufficient, (nor necessary?), to be balanced with pragmatism and purpose, a broader approach ...
+- **Dogmatic purism**: <strong>\*100%\*</strong> free, full stop — at the cost of excluding real use cases, legitimate needs, whole collectives ...
+- **Emancipatory computing**: free software is necessary but not sufficient — weigh pragmatism and purpose inside a broader approach ...
 
 <center style="padding-top: 0.5em;"><strong>
-→ 3~6 months of volunteer energy swallowed up, the CHATONS collective labeled "proprietary", it took insane proportions ...
+→ 3–6 months of volunteer energy swallowed. The CHATONS collective branded "proprietary". It spiraled absurdly ...
 </strong></center>
 
 ---
@@ -418,28 +418,28 @@ You could almost say their empire <br/>was built *thanks to* free software ...
 ## Free software: an obsolete struggle
 
 - Free software was invented **40 years ago**
-- Not really questioned or evolved since, despite the mayhem of the last 20 years
+- Hardly questioned or updated since — through 20 years of chaos
 
 <br/>
 <br/>
 <center style="font-size: 1.2em;">
-    <strong>In reality, <span style="text-decoration-line: underline; text-decoration-thickness: 5px;">if tomorrow Facebook's or Twitter's code were published under a free license</span></strong><br/>
-    <strong><span style="text-decoration-line: underline; text-decoration-thickness: 5px;">it would change basically nothing about the societal stakes</span></strong>
+    <strong>In fact, if Facebook's or Twitter's code went free tomorrow,<br/>
+    <span style="text-decoration-line: underline; text-decoration-thickness: 5px;">it would change essentially nothing</span> about the societal stakes</strong>
 </center>
 <br/>
 
-- **Governance**: it is Facebook / Twitter who decides how its code / the "rules of the game" evolve.
-    - Send a PR if you want, it won't be merged
-- **Network effect**: you can fork / start your own Facebook if you want, nobody will be on it
-- **Centralization, monetization of private life, generalized surveillance**: if it's centralized and keeps growing, it will end up corrupted by money and power
-- **Impunity**: open code or not, we know the GAFAM are not in danger despite all the disgusting scandals
+- **Governance**: Facebook / Twitter decide how the code — the "rules of the game" — evolve.
+    - Send a PR if you want. It won't get merged
+- **Network effect**: fork and launch your own Facebook if you want. Nobody will show up
+- **Centralization, monetized private life, total surveillance**: anything centralized that keeps growing ends up corrupted by money and power
+- **Impunity**: open code or not, Big Tech is untouchable despite every disgusting scandal
 - ...
 
 <br/>
 <br/>
 <center style="font-size: 1.2em;">
-   <strong style="text-decoration-line: underline; text-decoration-thickness: 5px;">Chrome(ium) and Android are free, that doesn't take any power away from Google, quite the opposite</strong><br/>
-    <strong>Some free tools / building blocks come from Meta or Twitter: Bootstrap, React, Docusaurus, ...</strong>
+   <strong style="text-decoration-line: underline; text-decoration-thickness: 5px;">Chrome(ium) and Android are free — and Google holds more power than ever</strong><br/>
+    <strong>Plenty of beloved free tools ship from Meta or Twitter: Bootstrap, React, Docusaurus, ...</strong>
 <br/>
 </center>
 
@@ -454,28 +454,28 @@ You could almost say their empire <br/>was built *thanks to* free software ...
 
 <div style="width: 80%; margin: auto; border-left: 10px solid lightgrey; padding-left: 10px; ">
     <em>
-Deleting unemployed people's benefits with emails sent on Thunderbird, refusing someone's medical treatment with a LibreOffice Calc spreadsheet, changes nothing for the better.
+Cutting the unemployed's benefits by email from Thunderbird, refusing someone's medical treatment from a LibreOffice Calc sheet — nothing about it improves.
 
-That our racist police kills without due process and then files its report under Linux won't make it less racist.
+Our racist police kills without due process, then files its report under Linux. It is no less racist.
 
-Video surveillance won't make my life sweeter if I know everything is stored on a self-hosted server and watched on VLC installed on Manjaro.
+Video surveillance won't make life sweeter because the footage sits on a self-hosted server, watched on VLC on Manjaro.
 
-In a society that is racist, capitalist, sexist and reactionary on every front, everything stays rotten and bitter, even if there's a Tux on the wallpaper. Would Elon Musk seem friendlier if he were a fervent admirer of GPL licenses? What about <a href="https://www.portail-ie.fr/univers/blockchain-data-et-ia/2024/grok-1-lia-open-source-delon-musk-alimentee-par-x/">his Open Source AI</a>?
+In a racist, capitalist, sexist, reactionary society, everything stays rotten and bitter, Tux wallpaper or not. Would Elon Musk be a better guy if he adored the GPL? Ask <a href="https://www.portail-ie.fr/univers/blockchain-data-et-ia/2024/grok-1-lia-open-source-delon-musk-alimentee-par-x/">his "Open Source" AI</a>.
     </em>
 </div>
 
 <center>
-(copy-pasta from <a href="https://blog.cyphergoat.net/blog/a-quoi-servent-les-libristes/">À quoi servent les libristes -- Cyphergoat.net</a>, itself translated from French)
+(copy-pasta from <a href="https://blog.cyphergoat.net/blog/a-quoi-servent-les-libristes/">"What are free-software people good for?" — cyphergoat.net</a>)
 </center>
 
 <br/>
 
 <center>
-<em>"Yeah no but that's because free software is <strong>neutral,</strong><br/>
-    you can't restrict usage, it's a slippery slope!"</em>
+<em>"Yes, but free software is <strong>neutral</strong> — you can't restrict usage,<br/>
+    that's a slippery slope!"</em>
 
-→ OK dude, personally I don't feel like staying neutral while the jackboots march.
-**In a year the far-right could be in power and you ... install Coreboot and organize TupperVim meetups?**
+→ Mate, I'm done being neutral while the jackboots march.
+**In a year the far-right could hold power, and you? Flash Coreboot and host a TupperVim meetup?**
 </center>
 
 
@@ -486,15 +486,15 @@ In a society that is racist, capitalist, sexist and reactionary on every front, 
 </center>
 
 <center>
-<img src="https://md.globenet.org/uploads/b20395a9-9723-42d6-bbd5-46fb9b445c90.gif" style="height: 12em;"  />
+<img src="img/b20395a9-9723-42d6-bbd5-46fb9b445c90.gif" style="height: 12em;"  />
     <div style="width: 50px; display: inline-block;"></div>
-<img src="https://md.globenet.org/uploads/455ba080-8fb3-427f-85bc-6126cb80062e.png" style="height: 12em;" />
+<img src="img/455ba080-8fb3-427f-85bc-6126cb80062e.png" style="height: 12em;" />
 <br/>
-<img src="https://md.globenet.org/uploads/90bac76c-6400-4a6d-9214-e97429744130.jpg" style="height: 10em;"/>
+<img src="img/90bac76c-6400-4a6d-9214-e97429744130.jpg" style="height: 10em;"/>
 <img src="img_en/f1146fb2-bff0-46b2-b20b-c759906f1429.jpg" style="height: 10em;" />
 <br/>
 
-<strong>More like "Free Software, Free Silicon Valley Engineers", am I right?</strong>
+<strong>More like "Free Software, Free Silicon Valley Engineers", innit?</strong>
 
 </center>
 
@@ -597,7 +597,7 @@ In a society that is racist, capitalist, sexist and reactionary on every front, 
 
 <br/>
 <center>
-    <strong>Well well, that suspiciously resembles the definition of "libertarian (anarchist)" or "anarchism"</strong>
+    <strong>Hang on — that sounds suspiciously like the definition of "anarchism"</strong>
 </center>
 
 
@@ -612,7 +612,7 @@ Wikipedia:
     The <strong>libertarian</strong> or <strong>anarchist</strong> project aims to build <strong>a society without domination or exploitation, where producer-individuals freely associate and cooperate through dynamics of self-management, federalism and political liberty</strong> via direct democracy organized around imperative mandates.
 </div>
 
-Applied to computing, to the digital, to technology, this gives:
+Applied to computing and technology, this gives:
 <center>
 
 (Tele-communism? techno-libertarianism?)
@@ -622,13 +622,13 @@ Applied to computing, to the digital, to technology, this gives:
 </h4>
 
 
-<img src="https://md.globenet.org/uploads/ed91a340-cdbd-4c59-9b7a-7c4f1114ab22.jpg" style="height: 8em;" />
+<img src="img/ed91a340-cdbd-4c59-9b7a-7c4f1114ab22.jpg" style="height: 8em;" />
 <span style="width: 50px; display: inline-block;"></span>
-<img src="https://md.globenet.org/uploads/b1fd12ad-0801-4523-b51e-f6a7a6461d5c.jpg" style="height: 8em;" />
+<img src="img/b1fd12ad-0801-4523-b51e-f6a7a6461d5c.jpg" style="height: 8em;" />
 
 <h5>
-Critiquing the power relations carried by technology / tools,<br/>
-reappropriation, emancipation, building tools through horizontal dynamics...
+Critique the power relations baked into technology —<br/>
+reappropriate, emancipate, build tools through horizontal dynamics...
 </h5>
 
 
@@ -670,17 +670,17 @@ or alternatively
 
 ## Converging with other struggles
 
-## There are a thousand things to learn from other comrades
+## A thousand things to learn from comrades in other struggles
 
 - How to create inclusive spaces (IRL or online)
 - Popular education techniques
 - Methods for welcoming, facilitating, organizing communities, collective intelligence
-- Knowing how to care for collectives
-- Knowing how to communicate with the public
+- How to care for a collective
+- How to talk to anyone outside the bubble
 - Ecological stakes
 - Political theories
-- Understanding what people actually need in terms of tools or features, on the ground
-- Understanding why existing tools don't meet those needs
+- What people genuinely need from tools, on the ground
+- Why the tools that exist fail them
 - ...
 
 <center>
@@ -691,17 +691,17 @@ See also: <a href="http://www.cooperations.infini.fr/spip.php?article11428">Beyo
 
 ---
 
-## Fuck techno-solutionist contempt
+## Fuck techno-solutionist snobbery
 
-Digital emancipation is **a systemic question**, far beyond purely "software" or "technical" aspects ...
+Digital emancipation is **a systemic problem** — nothing like a purely "software" or "technical" issue ...
 
 - *"People are stupid for using WhatsApp when Signal exists"*
-  - Well actually, leaving WhatsApp can mean cutting yourself off from your family. Does cutting yourself off from your family make you free?
+  - Leaving WhatsApp can mean losing your family. Is exile emancipating?
 
 <br/>
 
 - *"LOL you use Google/Windows/a Mac, that's bad"*
-  - Well actually, if leaving a hegemony were easy, the problem wouldn't exist
+  - If leaving a hegemony were easy, the problem wouldn't exist
 
 <center style="padding: 30px 0;">
 <img src="img_en/403497b8-caa4-48a9-9051-e1c13d1c6f56.jpg" style="height: 12em;"/>
@@ -709,9 +709,9 @@ Digital emancipation is **a systemic question**, far beyond purely "software" or
 
 <center>
 <strong>
-We won't emancipate anyone with heavy-handed, guilt-tripping techno-solutionist injunctions.
+Nobody is emancipated by guilt-tripping techno-solutionist commandments.
 
-It's just a way of burying your head in the sand about a whole part of the problem, while placing yourself above others.
+It buries your head in the sand on half the problem — from a comfy position of superiority.
 </strong>
 </center>
 
@@ -720,24 +720,24 @@ It's just a way of burying your head in the sand about a whole part of the probl
 ## Struggling is collective
 
 <center>
-<img src="https://md.globenet.org/uploads/3c82c63c-fa6a-4539-badb-bf757d19054c.png" style="height: 2em;" />
+<img src="img/3c82c63c-fa6a-4539-badb-bf757d19054c.png" style="height: 2em;" />
 </center>
 
 - "I self-host my email"
     - Great, but if the rest of society uses GMail, Google will still have your emails
 
-- "Just do the same, you only have to use Docker, it's easy"
-    - Actually, no, it's not easy, you're just a white self-taught engineer guy who bathes in computing
+- "Just do the same, Docker makes it easy"
+    - No. It's not easy. You're a white engineer who was potty-trained in a terminal
 
-- "The government censors, but I know how to use a VPN and change my DNS"
-    - Good for you, what about the remaining 99.99% of the population?
+- "The government censors, but I know VPNs and custom DNS"
+    - Good for you. What about the other 99.99%?
 
 <br/><br/>
 
 <center><strong>
-If only you and your engineer buddies know how to emancipate yourselves,<br/>
-that's not emancipation,<br/>
-that's just techno-wanking among the privileged
+If emancipation extends only to you and your engineer friends,<br/>
+it isn't emancipation —<br/>
+it's techno-wanking among the privileged
 </strong></center>
 
 
@@ -745,56 +745,56 @@ that's just techno-wanking among the privileged
 
 ## Check your privileges
 
-Typical profile of a free-software zealot: young, able-bodied, white cisgender straight man, master's degree / self-taught, born in the West
+The typical free-software militant: young, able-bodied, white, cis, straight, master's degree or proudly self-taught, born in the West
 
 <center>
-<strong>→ How subversive do you think you can be, building an emancipatory alt-tech,<br/>when you yourself are in the top 0.1% of the privileged at a global scale?</strong>
+<strong>→ How subversive can you really be, building emancipatory alt-tech<br/>from the global top 0.1% of privilege?</strong>
 </center>
 
 <br/>
 
 - [5-10%](https://arxiv.org/pdf/2105.08777) women in free software (~1% in Debian), vs [~20%](https://rootstack.com/en/blog/women-tech-2024-increasing-their-presence-development-world) in computing in general
-- LinuxFR working itself into a frenzy at the slightest inclusive midpoint dot, with sudden empathy for dyslexic people
-- 32 free-software zealots coming out of the woodwork as soon as someone mentions a non-mixed / chosen-mix event
+- LinuxFR melting down over a single inclusive dot, suddenly agonizing for dyslexic readers
+- 32 militants emerging from every woodwork the moment an event is announced women-only / chosen-mix
     - e.g. LUGate @ Strasbourg: reaction on the LUG mailing list to the Cybercabanes workshop by Hackstub/Hacqueen in 2022
-- Testimonies in bulk from people who don't feel legitimate, or about the effort it takes to fit into such an environment
-- *"Oh no there's a trans flag in my interface, yet technology should stay neuuuuuutral"*
+- Endless testimonies from people who never felt legitimate — and the sheer effort of fitting in
+- *"There's a trans flag in my UI — but technology should stay neuuuuuutral"*
 
 <center>
-<img src="https://md.globenet.org/uploads/845a5f4e-1527-4381-83ce-fada33d93568.png" style="height: 7em;" />
-<img src="https://md.globenet.org/uploads/0eab6ac4-5945-4ebb-b61a-554c89b2c61f.jpg" style="height: 7em;" />
+<img src="img/845a5f4e-1527-4381-83ce-fada33d93568.png" style="height: 7em;" />
+<img src="img/0eab6ac4-5945-4ebb-b61a-554c89b2c61f.jpg" style="height: 7em;" />
 
-Apparently, "displaying a trans flag on March 31st" = "pushing a political ideology" (help) 🤦
+Apparently "displaying a trans flag on March 31st (trans visibility day)" = "pushing ideology" (help) 🤦
 </center>
 
 ---
 
 ## Check your privileges
 
-Typical profile of a free-software zealot: young, able-bodied, white cisgender straight man, master's degree / self-taught, born in the West
+The typical free-software militant: young, able-bodied, white, cis, straight, master's degree or proudly self-taught, born in the West
 
 <center>
-<strong>→ How subversive do you think you can be, building an emancipatory alt-tech,<br/>when you yourself are in the top 0.1% of the privileged at a global scale?</strong>
+<strong>→ How subversive can you really be, building emancipatory alt-tech<br/>from the global top 0.1% of privilege?</strong>
 </center>
 
 <br/>
 
 - [5-10%](https://arxiv.org/pdf/2105.08777) women in free software (~1% in Debian), vs [~20%](https://rootstack.com/en/blog/women-tech-2024-increasing-their-presence-development-world) in computing in general
-- LinuxFR working itself into a frenzy at the slightest inclusive midpoint dot, with sudden empathy for dyslexic people
-- 32 free-software zealots coming out of the woodwork as soon as someone mentions a non-mixed / chosen-mix event
+- LinuxFR melting down over a single inclusive dot, suddenly agonizing for dyslexic readers
+- 32 militants emerging from every woodwork the moment an event is announced women-only / chosen-mix
     - e.g. LUGate @ Strasbourg: reaction on the LUG mailing list to the Cybercabanes workshop by Hackstub/Hacqueen in 2022
-- Testimonies in bulk from people who don't feel legitimate, or about the effort it takes to fit into such an environment
-- *"Oh no there's a trans flag in my interface, yet technology should stay neuuuuuutral"*
+- Endless testimonies from people who never felt legitimate — and the sheer effort of fitting in
+- *"There's a trans flag in my UI — but technology should stay neuuuuuutral"*
 
 <center>
-<img src="https://md.globenet.org/uploads/845a5f4e-1527-4381-83ce-fada33d93568.png" style="height: 7em;" />
-<img src="https://md.globenet.org/uploads/0eab6ac4-5945-4ebb-b61a-554c89b2c61f.jpg" style="height: 7em;" />
+<img src="img/845a5f4e-1527-4381-83ce-fada33d93568.png" style="height: 7em;" />
+<img src="img/0eab6ac4-5945-4ebb-b61a-554c89b2c61f.jpg" style="height: 7em;" />
 
-Apparently, "displaying a trans flag on March 31st" = "pushing a political ideology" (help) 🤦
+Apparently "displaying a trans flag on March 31st (trans visibility day)" = "pushing ideology" (help) 🤦
 </center>
 
 
-<img src="https://md.globenet.org/uploads/98221104-d600-4968-ab23-a99e818c9e89.gif" style="position: absolute; bottom: 3em; left: 35em; height: 9em;" />
+<img src="img/98221104-d600-4968-ab23-a99e818c9e89.gif" style="position: absolute; bottom: 3em; left: 35em; height: 9em;" />
 <img src="img_en/d01542b9-c799-4729-b4f5-9344b31bc047.png" style="position: absolute; transform: rotate(-20deg); bottom: 10em; left: 9em; width: 40em;" />
 
 
@@ -807,7 +807,7 @@ Apparently, "displaying a trans flag on March 31st" = "pushing a political ideol
 
 ---
 
-## Ecology, well, that's a subject too
+## Oh, and ecology — that's a subject too
 
 
 <center style="padding-top: 3em;">
@@ -818,9 +818,9 @@ Apparently, "displaying a trans flag on March 31st" = "pushing a political ideol
 <div style="padding-left: 350px;"><small>(visual idea <a href="https://louisderrac.com/conferences/libre-acceptable/">stolen from Louis Derrac</a>)</small></div>
 
 <center style="font-weight: bold; padding-top: 1em;">
-    → All of this has concrete implications in terms of hardware people buy, hence manufactured, hence mined
+    → A real chain: software people can run → hardware they buy → manufactured → mined
     <br/>
-    and in terms of "who in the world can actually use this software"
+    and an answer to "who on this planet can actually use this software"
 </center>
 
 
@@ -831,7 +831,7 @@ Apparently, "displaying a trans flag on March 31st" = "pushing a political ideol
 
 
 <center>
-    <img src="https://md.globenet.org/uploads/c32d9f49-5292-447a-acc7-f05000796181.png" style="height: 25em;" />
+    <img src="img/c32d9f49-5292-447a-acc7-f05000796181.png" style="height: 25em;" />
 </center>
 
 ---
@@ -848,7 +848,7 @@ Apparently, "displaying a trans flag on March 31st" = "pushing a political ideol
 ## "Just contribute", "Just send a PR"
 
 <center>
-    <img src="https://md.globenet.org/uploads/6088c97d-3653-42f4-81f9-ad5b6f9197bc.jpg" style="height: 25em;" />
+    <img src="img/6088c97d-3653-42f4-81f9-ad5b6f9197bc.jpg" style="height: 25em;" />
 </center>
 
 ---
@@ -856,7 +856,7 @@ Apparently, "displaying a trans flag on March 31st" = "pushing a political ideol
 ## Firefox Ideas
 
 <center>
-    <img src="https://md.globenet.org/uploads/0872871a-39f1-4cec-af16-695d379b5206.png" style="height: 25em;"/>
+    <img src="img/0872871a-39f1-4cec-af16-695d379b5206.png" style="height: 25em;"/>
 </center>
 
 ---
@@ -922,16 +922,16 @@ As a foundation for emancipation, we've seen better...
 </div>
 
 <center style="padding-top: 2em;">
-Forms of organization / governance that have their advantages ... and also their limits.
+Fine models of governance ... with limits.
 
-<strong>Especially when those who are impacted cannot necessarily "do"...</strong>
+<strong>Especially when the people impacted can't necessarily "do"...</strong>
 
-That looks an awful lot like domination through a tool ...
+Which is exactly what domination by a tool looks like ...
 </center>
 
 ---
 
-## Deconstructing techno-elite culture
+## Deconstructing techno-elitism
 
 The free-software crowd:
 - *"Just contribute"*
@@ -941,16 +941,16 @@ The free-software crowd:
 
 <br/>
 
-But it goes further, <strong style="text-decoration-line: underline; text-decoration-thickness: 3px;">the users themselves have internalized the elitism</strong>:
+Worse: <strong style="text-decoration-line: underline; text-decoration-thickness: 3px;">users themselves have internalized the elitism</strong>:
 - *"I'm useless at computing"*
 - *"I'm a noob, I use the graphical interface instead of the command line"*
-- "The tool must be right" (Anecdote about Valérie from accounting at Coopaname: *"It tells me I'm not allowed, so I must not be allowed"* <small>Spoiler: actually, she should have been allowed</small>)
+- "The tool can't be wrong" (Valérie from accounting at Coopaname: *"It says I'm not allowed — so I must not be allowed."* <small>Spoiler: she was allowed</small>)
 
 <br/><br/>
 <center>
-Generally speaking, <strong>computing is experienced as magic</strong>
+Generally, <strong>computing is lived as magic</strong>
 
-and above all, <strong style="text-decoration-line: underline; text-decoration-thickness: 3px;">people declare themselves non-experts</strong> (even flagellate themselves), <strong style="text-decoration-line: underline; text-decoration-thickness: 3px;">therefore not legitimate to criticize / question the tool</strong>
+and above all, <strong style="text-decoration-line: underline; text-decoration-thickness: 3px;">people self-declare as non-experts</strong> (self-flagellating even) — <strong style="text-decoration-line: underline; text-decoration-thickness: 3px;">therefore unfit to criticize or question the tool</strong>
 </center>
 
 ---
@@ -965,10 +965,10 @@ or **how you do your job** (e.g. accounting software) (see also [*Code is law* -
 
 **The tool conditions the way we use it, work, and think**
 
-- Having only the right to use the tool, without the legitimacy to criticize it, <strong style="text-decoration-line: underline; text-decoration-thickness: 3px;">that is being a proletarian of computing</strong>
-- It is accepting to adapt to a tool that is not adapted
-- It is accepting the suffering caused by the tool
-- It is denying the expertise you have about usage and need
+- Permitted only to use the tool, never to judge it — <strong style="text-decoration-line: underline; text-decoration-thickness: 3px;">that is the proletarian condition of computing</strong>
+- Adapting yourself to a tool that doesn't fit
+- Accepting the suffering the tool causes
+- Denying your own expertise as the person who uses it and needs it
 
 
 <div style="width: 75%; text-align: center; margin: auto; padding-top: 2em;">
@@ -977,9 +977,9 @@ are the people who use it.
 <br/>
     <br/>
 <strong>
-    To emancipate yourself is to have power over your tool: <span style="text-decoration-line: underline; text-decoration-thickness: 3px;" >being a craftsperson</span>,<br/>
+    Emancipation is power over your tool: <span style="text-decoration-line: underline; text-decoration-thickness: 3px;" >being a craftsperson</span> —<br/>
     understanding how it works,<br/>
-    and knowing how to say how it should work
+    and saying out loud how it should work
 </strong>
 </div>
 
@@ -994,27 +994,27 @@ are the people who use it.
 <h3>Fuck techno-elitism</h3>
 <br/>
 
-This is my tool of work
+This is my working tool.
 
-I know how I use it, I have the right to know how it works
+I know how I use it — I have the right to know how it works
 
-<strong>I'm not a dev, but <span style="text-decoration-line: underline; text-decoration-thickness: 3px;" >I have the right to take a critical look at my tool</span></strong>
+<strong>I'm not a dev, but <span style="text-decoration-line: underline; text-decoration-thickness: 3px;" >I'm allowed to look at my tool critically</span></strong>
 
-<strong>I'm not a dev, but <span style="text-decoration-line: underline; text-decoration-thickness: 3px;" >I am legitimate to say how I think it should work</span></strong>
+<strong>I'm not a dev, but <span style="text-decoration-line: underline; text-decoration-thickness: 3px;" >I'm legitimate in saying how it should work</span></strong>
 
-<strong>I'm not a dev, but <span style="text-decoration-line: underline; text-decoration-thickness: 3px;" >I have the right to expect my opinion to be taken into account</span></strong>
+<strong>I'm not a dev, but <span style="text-decoration-line: underline; text-decoration-thickness: 3px;" >my opinion deserves to be taken into account</span></strong>
 
 It's not up to humans to adapt to the tool
 
-It's up to the tool to be adapted to humans
+It's up to the tool to fit humans
 </center>
 
 ---
 
 ## Making society: power to the users
 
-- Believing people will emancipate themselves by turning them into developers is a liberal, individualist, completely delusional vision
-- Emancipation is collective, it requires **working together, making society**
+- Expecting people to emancipate by becoming developers is a liberal, individualist, utterly detached fantasy
+- Emancipation is collective: it means **working together — making society**
 - **Users should have power over the tool, through the developers**
 - Developers cannot be volunteers trading their free time for power
 - **Break the boundaries: devs and users should be colleagues, friends, comrades in struggle**
@@ -1025,7 +1025,7 @@ It's up to the tool to be adapted to humans
 </center>
 
 - A whole culture to invent. A good vibe in project-communities like [YesWiki](https://yeswiki.net/), [TiBillet](https://tibillet.coop/)
-- (For all this to happen, users still need to feel legitimate, and devs need to be proactive...)
+- (Users must feel legitimate, and devs must reach out — or none of this happens)
 
 
 ---
@@ -1042,7 +1042,7 @@ the code, the issues, the PRs, the pipelines
 <br/>
 
 What about platforms centered on
-<strong>use cases, needs, feedback and experience, design, making decisions collectively, ... ?</strong>
+<strong>usage, needs, lived experience, design, deciding together ... ?</strong>
 </center>
 <br/>
 
@@ -1054,27 +1054,27 @@ Stop burying your head in the sand about the business model
 - To hell with "project" logic
 - Some tools are so essential they should be funded like a public service
 - ...
-- (But can any of this exist in a capitalist and neo-liberal world?)
+- (Can any of it survive a capitalist world, though?)
 
 ---
 
 ## Conclusion
 
 <center>
-<img src="https://md.globenet.org/uploads/86ae9535-a8c0-4def-b45f-e6dc32fd468d.png" style="height: 2.5em;" />
+<img src="img/86ae9535-a8c0-4def-b45f-e6dc32fd468d.png" style="height: 2.5em;" />
 </center>
 
-**Free software was born 40 years ago. It is politically obsolete. For at least 10-15 years.** (Hello?)
+**Free software is 40. Politically obsolete — for 10-15 years now, at least.** (Hello?)
 
 **Free software: the digital social-democracy (social-technocracy)?**
-- Not supposed to be an end in itself, just a stepping stone towards "real commons"
-- By accepting too much to be buddy-buddy with or engulfed by capital / the GAFAM, it has no political or emancipatory substance left
-- Dominated by white cis straight men, many of them off the mark on gender, anti-ableism, inclusivity... "Technology is neutral" (help)
-- The blinders of sterile activist purity prevent progress <small>(... cf. SSPL, the schism around the CHATONS charter, post-free licenses, ...)</small>
+- Never meant to be an end in itself — a stepping stone towards "real commons"
+- Too comfortable cozying up to — being eaten by — capital, it keeps no political or emancipatory substance
+- Dominated by white cis straight men, many wildly off the mark on gender, ableism, inclusivity... "Technology is neutral" (help)
+- The blinders of purity politics block all progress <small>(... cf. SSPL, the CHATONS schism, post-free licenses, ...)</small>
 
 <br/>
 
-**It is high time to find another anchor (a charter? ..) for an "ethical", "convivial", "caring", inclusive, eco-friendly, acceptable, kind, emancipatory, libertarian (anarchist) alt-tech ...**
+**Time to anchor our alt-tech somewhere else — a charter? — for something ethical, convivial, inclusive, ecological, acceptable, emancipatory, anarchist ...**
 - transparent, horizontal, *collective* governance, ***with*** the users
 - respect for all impacted humans
 - accessible, internationalized, ...
@@ -1101,9 +1101,9 @@ Stop burying your head in the sand about the business model
 </center>
 
 <div style="display: flex; margin: 0.5em auto; width: 75%;">
-    <img src="https://md.globenet.org/uploads/ed91a340-cdbd-4c59-9b7a-7c4f1114ab22.jpg" style="height: 6.5em;" />
+    <img src="img/ed91a340-cdbd-4c59-9b7a-7c4f1114ab22.jpg" style="height: 6.5em;" />
     <div style="display: inline-block; flex-grow: 1;"></div>
-    <img src="https://md.globenet.org/uploads/b1fd12ad-0801-4523-b51e-f6a7a6461d5c.jpg" style="height: 6.5em;" />
+    <img src="img/b1fd12ad-0801-4523-b51e-f6a7a6461d5c.jpg" style="height: 6.5em;" />
 </div>
 
 ---
