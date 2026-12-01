@@ -24,4 +24,4 @@ screenshots whose French is incidental (kept intact as evidence).
 
 ## FOSDEM 2019 talk transcript
 
-Machine-generated transcript ([transcript-fosdem2019.md](transcript-fosdem2019.md)) + subtitles ([transcript-fosdem2019.vtt](transcript-fosdem2019.vtt)) of Aleks' related FOSDEM 2019 talk "YunoHost" (https://archive.fosdem.org/2019/schedule/event/yunohost/). faster-whisper medium int8, unreviewed.
+Machine-generated transcript ([transcript-fosdem2019.md](transcript-fosdem2019.md)) + subtitles ([transcript-fosdem2019.vtt](transcript-fosdem2019.vtt)) of Aleks' related FOSDEM 2019 talk "YunoHost" (https://archive.fosdem.org/2019/schedule/event/yunohost/). The talk was delivered **in English**; transcript is **English** (faster-whisper medium int8, unreviewed).
