@@ -21,3 +21,7 @@ edited copies live in `img_en/` and `slides.md` references them with
 relative paths. To republish on HedgeDoc, upload `img_en/*` and rewrite
 those paths to hosted URLs. Skipped: one network-graph diagram and two
 screenshots whose French is incidental (kept intact as evidence).
+
+## FOSDEM 2019 talk transcript
+
+Machine-generated transcript ([transcript-fosdem2019.md](transcript-fosdem2019.md)) + subtitles ([transcript-fosdem2019.vtt](transcript-fosdem2019.vtt)) of Aleks' related FOSDEM 2019 talk "YunoHost" (https://archive.fosdem.org/2019/schedule/event/yunohost/). faster-whisper medium int8, unreviewed.
